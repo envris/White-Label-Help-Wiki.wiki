@@ -1,8 +1,6 @@
-# White label front end theme
-
 ## Brief description
 
-The "White label" theme is what gives the site its look and feel. It provides styles and extra functionality.
+The "White label" front end theme is what gives the site its look and feel. It provides styles and extra functionality.
 
 ***
 
