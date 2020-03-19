@@ -1,18 +1,15 @@
-# Page heading 
-`[click edit, copy & paste me]`
-
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+The "White label admin" theme is what gives the admin page its look and feel. It provides styles and extra functionality.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+The "White label admin" theme is a theme built to add styles and customisations to the admin page on the White Label website. Drupal administration themes can be switched around to achieve different looks/feels. However, this theme has been custom built for the white label administrators, and provides many enhancements.
 
 ***
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The styles for the "White label admin" theme is written in CSS and it can be found under the theme's `css` folder.
