@@ -5,5 +5,10 @@
 * **Content types**
 * **Fields**
 * **Media**
+  * [Audio](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Audio)
+  * [Document](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Document)
+  * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Image)
+  * [Remote Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Remote-Video)
+  * [Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Video)
 * **Taxonomies**
 * **Other**
