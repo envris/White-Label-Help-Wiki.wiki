@@ -11,5 +11,6 @@
   * [Remote Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Remote-Video)
 * **Taxonomies**
   * [Region](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Region)
+  * [Audience](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Audience)
   * [Resource type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Resource-type)
 * **Other**
