@@ -14,7 +14,7 @@ The "Region" vocabulary has the following fields:
 * Name : Name / Title of the location. E.g. "Victoria"
 * Description : Short description about the location
 * Geospatial (geo-json) : GeoJSON data for the location. This field accept text data in GeoJSON format. Go to https://geojson.org/ and http://geojson.io/ for more information and examples.
-* Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search indexing.
+* Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
 ***
 
