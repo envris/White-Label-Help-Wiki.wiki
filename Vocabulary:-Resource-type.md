@@ -13,7 +13,7 @@ Click "Add term" to add new resource type or click "Edit" to edit one of the exi
 The "Resource type" vocabulary has the following fields:
 * Name : Name of the resource type. E.g. Fact Sheet, FAQ
 * Description : Short description about the resource type
-* Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search indexing.
+* Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
 ***
 
