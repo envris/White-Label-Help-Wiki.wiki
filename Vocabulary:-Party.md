@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Party" to store the list of organisations and individuals. This taxonomy can be used to set the owner of a content.
+Taxonomy vocabulary "Party (organisation)" to store the list of organisations and individuals. This taxonomy can be used to set the owner of a content.
 
 ***
 
