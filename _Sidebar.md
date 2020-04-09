@@ -3,6 +3,7 @@
   * [White label](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label)
   * [White label admin](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label-admin-theme)
 * **Content types**
+  * [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
 * **Fields**
 * **Media**
   * [Audio](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Audio)
