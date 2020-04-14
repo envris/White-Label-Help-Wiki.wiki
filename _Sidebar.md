@@ -20,5 +20,6 @@
   * [Resource type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Resource-type)
   * [Party (organisation)](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Party-(organisation))
   * [Program](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Program)
+  * [Article Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Article-type)
   * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Consultation)
 * **Other**
