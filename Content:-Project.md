@@ -47,11 +47,11 @@ Field Types:
 * CTA : field_cta, Text (plain)
 * Thumbnail : Entity Reference | Media: Image
 * Search Exclude : field_search_exclude, Boolean, default: false
-* Status : field_status, Entity Reference | Taxonomy | Consultation, limit 1
+* Status : field_status, Entity Reference | Taxonomy | Status, limit 1
 * Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
-* Audiences : field_audiences, Entity Reference | Audience | Theme, unlimited
+* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
 * Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
