@@ -5,6 +5,7 @@
 * **Content types**
   * [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
   * [Project](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project)
+  * [Case Study](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Case-Study)
   * [Function](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Function)
 * **Fields**
 * **Media**
