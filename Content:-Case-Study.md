@@ -48,7 +48,7 @@ Field Types:
 * Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
-* Audiences : field_audiences, Entity Reference | Audience | Audience, unlimited
+* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
 * Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
