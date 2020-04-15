@@ -1,0 +1,66 @@
+## Brief description
+
+Content type **Resource** or publication is information or attachments relating to other content on the site. It can be embedded in components.
+
+***
+
+## Detailed description
+
+Content editors and site admins can add the resource from "Content > Add content > Resource" (/node/add/resource).
+
+The "Resource" content type has the following fields:
+* Title : Title of the resource.
+* Components : A set of paragraphs for the main content of the resource page.
+* CTA : The “Read More” link text when displayed in a list.
+* Description : Short description about the resource.
+* Updated date : Last updated date of the resource.
+* Published date : Published date of the resource.
+* Status : Status of the resource.
+* Superseded by : Superseded by other resource.
+* Attachments : Document attachments for the resource.
+* Summary: Summary content of the resource.
+* External resource link: Link to external resource.
+* Thumbnail : The thumbnail image when displayed in a list.
+* Themes : Theme to categorise the resource.
+* Tags : Tag to categorise the resource.
+* Regions : Region to categorise the resource.
+* Audiences : Audience to categorise the resource.
+* Legislations : Legislation to categorise the resource.
+* Relevant Parties : Party to categorise the resource.
+* Programs :  Program to categorise the resource.
+* Consultations : Consultations related to the resource.
+* Associated with : Other content associated with the resource.
+* Resource type: Type of resource (E.g. Fact sheet, FAQ)
+
+
+***
+
+## Technical description
+
+Package: Resource
+
+Field Types:
+* Title : Default Drupal title field for content type.
+* Components : field_components, Entity reference revisions | Paragraphs
+* CTA : field_cta, Text (plain)
+* Description : field_description, Text (plain, long), required
+* Updated date : field_updated_date, Date | Date & time
+* Published date : field_published_date, Date | Date & time
+* Status : field_status, Entity Reference | Taxonomy | Status, limit 1
+* Superseded by : Entity Reference | Node: Resource
+* Attachments : field_attachments, Entity Reference | Media | Document, unlimited
+* Summary : field_summary, Text (formatted, long)
+* External resource link: field_external_resource_link, Link
+* Thumbnail : Entity Reference | Media: Image
+* Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
+* Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
+* Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
+* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
+* Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
+* Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
+* Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
+* Consultations : field_consultations, Entity Reference | Taxonomy | Consultation, unlimited
+* Associated with : field_associated_with, Entity Reference | Node | [Project, Function, Report, Report Content, Resource, Case Study]
+* Status : field_resource_type, Entity Reference | Taxonomy | Resource type, limit 1
+
+
