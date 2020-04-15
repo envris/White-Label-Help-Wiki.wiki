@@ -3,6 +3,7 @@
   * [White label](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label)
   * [White label admin](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label-admin-theme)
 * **Content types**
+  * [Basic page](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Basic-page)
   * [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
   * [Project](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project)
   * [Case Study](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Case-Study)
