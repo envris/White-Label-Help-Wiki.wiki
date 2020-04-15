@@ -23,4 +23,5 @@
   * [Article Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Article-type)
   * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Consultation)
   * [Theme](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Theme)
+  * [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Report-Content-Type)
 * **Other**
