@@ -10,6 +10,8 @@
   * [Resource](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Resource)
   * [Function](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Function)
 * **Fields**
+  * Taxonomy
+    * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
 * **Media**
   * [Audio](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Audio)
   * [Document](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Document)
