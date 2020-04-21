@@ -17,7 +17,7 @@ The "Basic page" content type has the following fields:
 * CTA : The “Read More” link text when displayed in a list.
 * Thumbnail : The thumbnail image when displayed in a list.
 * Status : Status of the page.
-* Superseded by : Superseded by other page.
+* Superseded by : Superseded by other content.
 
 ***
 
@@ -34,5 +34,5 @@ Field Types:
 * CTA : field_cta, Text (plain)
 * Thumbnail : Entity Reference | Media: Image
 * Status : field_status, Entity Reference | Taxonomy | Status, limit 1
-* Superseded by : Entity Reference | Node: Basic Page
+* Superseded by : Entity Reference | Node: Article, Basic Page, Case Study, Event, Function, Project, Report, Report Content, Resource, Submission 
 
