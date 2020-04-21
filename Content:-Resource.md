@@ -13,6 +13,9 @@ The "Resource" content type has the following fields:
 * Components : A set of paragraphs for the main content of the resource page.
 * CTA : The “Read More” link text when displayed in a list.
 * Description : Short description about the resource.
+* Temporal Range:
+    * Start Date
+    * End Date
 * Updated date : Last updated date of the resource.
 * Published date : Published date of the resource.
 * Status : Status of the resource.
@@ -44,6 +47,9 @@ Field Types:
 * Components : field_components, Entity reference revisions | Paragraphs
 * CTA : field_cta, Text (plain)
 * Description : field_description, Text (plain, long), required
+* Temporal Range: Field Group | Detail
+    * Start Date: field_start_date, Date | Date & time
+    * End Date: field_end_date, Date | Date & time
 * Updated date : field_updated_date, Date | Date & time
 * Published date : field_published_date, Date | Date & time
 * Status : field_status, Entity Reference | Taxonomy | Status, limit 1
