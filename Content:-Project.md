@@ -29,6 +29,9 @@ The "Project" content type has the following fields:
 * Programs :  Program to categorise the project.
 * Associated with : Functions associated with the project.
 * Meta tags : Meta tags information for this project page.
+* Temporal Range:
+    * Start Date
+    * End Date
 
 ***
 
@@ -57,4 +60,7 @@ Field Types:
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Associated with : field_associated_with, Entity Reference | Node | Function
 * Meta tags : field_meta_tags, Meta tags
+* Temporal Range: Field Group | Detail
+    * Start Date: field_start_date, Date | Date & time
+    * End Date: field_end_date, Date | Date & time
 
