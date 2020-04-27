@@ -30,4 +30,5 @@
   * [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Report-Content-Type)
 * **Components (Paragraphs)**
   * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
+  * [Content Block](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content-Block)
 * **Other**
