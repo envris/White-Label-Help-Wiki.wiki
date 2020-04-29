@@ -24,7 +24,7 @@ The "Project" content type has the following fields:
 * Tags : Tag to categorise the project.
 * Regions : Region to categorise the project.
 * Audiences : Audience to categorise the project.
-* Legislations : Legislation to categorise the project.
+* Legislation : Legislation to categorise the project.
 * Relevant Parties : Party to categorise the project.
 * Programs :  Program to categorise the project.
 * Associated with : Functions associated with the project.
@@ -55,7 +55,7 @@ Field Types:
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
 * Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
+* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Associated with : field_associated_with, Entity Reference | Node | Function
