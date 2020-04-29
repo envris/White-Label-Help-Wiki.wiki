@@ -33,6 +33,7 @@
 * **Components (Paragraphs)**
   * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
   * [Content Block](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content-Block)
+  * [Quicklink Dropdown](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Quicklink-Dropdown)
   * [Timeline](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline)
   * [Timeline Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event)
 * **Other**
