@@ -23,7 +23,7 @@ The "Submission" content type has the following fields:
 * Regions: Region to categorise the submission.
 * Stakeholder types : Stakeholder type (audience) to categorise the submission.
 * Programs :  Program to categorise the submission.
-* Meta tags: Meta tags information for this submission page.
+* Meta Tags: Meta tags information for this submission page.
 
 ***
 
@@ -46,5 +46,5 @@ Field Types:
 * Regions: field_region, Entity Reference | Taxonomy | Region, unlimited
 * Stakeholder types : field_stakeholder_type, Entity Reference | Audience | Theme, unlimited
 * Programs :  field_program, Entity Reference | Taxonomy | Program, unlimited
-* Meta tags: field_meta_tags, Meta tags
+* Meta Tags: field_meta_tags, Meta tags
 
