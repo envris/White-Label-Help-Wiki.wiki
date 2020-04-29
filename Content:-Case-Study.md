@@ -23,7 +23,7 @@ The "Case Study" content type has the following fields:
 * Tags : Tag to categorise the case study.
 * Regions : Region to categorise the case study.
 * Audiences : Audience to categorise the case study.
-* Legislations : Legislation to categorise the case study.
+* Legislation : Legislation to categorise the case study.
 * Relevant Parties : Party to categorise the case study.
 * Programs :  Program to categorise the case study.
 * Associated with : Project, Function, Report, Report Content or Resource associated with the case study.
@@ -52,7 +52,7 @@ Field Types:
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
 * Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
+* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Associated with : field_associated_with, Entity Reference | Node | Project, Function, Report, Report Content, Resource
