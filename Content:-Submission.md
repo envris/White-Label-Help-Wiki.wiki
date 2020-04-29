@@ -18,11 +18,11 @@ The "Submission" content type has the following fields:
 * Attachments : Document attachments for the submission.
 * Submitted by : Submitter name.
 * Consultation : Consultation related to the submission.
-* Theme : Theme to categorise the submission.
-* Tag : Tag to categorise the submission.
-* Region: Region to categorise the submission.
-* Stakeholder type : Stakeholder type (audience) to categorise the submission.
-* Program :  Program to categorise the submission.
+* Themes : Theme to categorise the submission.
+* Tags : Tag to categorise the submission.
+* Regions: Region to categorise the submission.
+* Stakeholder types : Stakeholder type (audience) to categorise the submission.
+* Programs :  Program to categorise the submission.
 * Meta tags: Meta tags information for this submission page.
 
 ***
@@ -41,10 +41,10 @@ Field Types:
 * Attachments : field_attachments, Entity Reference | Media | Document, unlimited
 * Submitted by : field_submitted_by, Text (plain), required
 * Consultation : field_consultation, Entity Reference | Taxonomy | Consultation, limit 1
-* Theme : field_theme, Entity Reference | Taxonomy | Theme, unlimited
-* Tag : field_tag, Entity Reference | Taxonomy | Tag, unlimited
-* Region: field_region, Entity Reference | Taxonomy | Region, unlimited
-* Stakeholder type : field_stakeholder_type, Entity Reference | Audience | Theme, unlimited
-* Program :  field_program, Entity Reference | Taxonomy | Program, unlimited
+* Themes : field_theme, Entity Reference | Taxonomy | Theme, unlimited
+* Tags : field_tag, Entity Reference | Taxonomy | Tag, unlimited
+* Regions: field_region, Entity Reference | Taxonomy | Region, unlimited
+* Stakeholder types : field_stakeholder_type, Entity Reference | Audience | Theme, unlimited
+* Programs :  field_program, Entity Reference | Taxonomy | Program, unlimited
 * Meta tags: field_meta_tags, Meta tags
 
