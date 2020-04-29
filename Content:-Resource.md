@@ -28,7 +28,7 @@ The "Resource" content type has the following fields:
 * Tags : Tag to categorise the resource.
 * Regions : Region to categorise the resource.
 * Audiences : Audience to categorise the resource.
-* Legislations : Legislation to categorise the resource.
+* Legislation : Legislation to categorise the resource.
 * Relevant Parties : Party to categorise the resource.
 * Programs :  Program to categorise the resource.
 * Consultations : Consultations related to the resource.
@@ -62,7 +62,7 @@ Field Types:
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
 * Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
+* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Consultations : field_consultations, Entity Reference | Taxonomy | Consultation, unlimited
