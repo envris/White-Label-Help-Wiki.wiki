@@ -15,6 +15,8 @@
 * **Media**
   * [Audio](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Audio)
   * [Document](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Document)
+  * [Embedded Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Embedded-Map)
+  * [Iframe](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Iframe)
   * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Image)
   * [Remote Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Remote-Video)
 * **Taxonomies**
