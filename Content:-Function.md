@@ -24,11 +24,11 @@ The "Function" content type has the following fields:
 * Tags : Tag to categorise the function.
 * Regions : Region to categorise the function.
 * Audiences : Audience to categorise the function.
-* Legislations : Legislation to categorise the function.
+* Legislation : Legislation to categorise the function.
 * Parties : Party to categorise the function.
 * Programs :  Program to categorise the function.
 * Consultations : Consultations related to the function.
-* Meta tags : Meta tags information for this function page.
+* Meta Tags : Meta tags information for this function page.
 
 ***
 
@@ -52,9 +52,9 @@ Field Types:
 * Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
 * Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
 * Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislations :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
+* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
 * Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Consultations : field_consultations, Entity Reference | Taxonomy | Consultation, unlimited
-* Meta tags : field_meta_tags, Meta tags
+* Meta Tags : field_meta_tags, Meta tags
 
