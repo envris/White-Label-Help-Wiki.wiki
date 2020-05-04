@@ -23,7 +23,7 @@ To be updated.
 ### View modes
 The "Article" content type has the following view modes configured:
 * Full content
-* Card Illustrative
+* [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node-Card-Illustrative)
 * Card
 * Flag Illustrative
 * Flag
