@@ -20,7 +20,7 @@ The "Article" content type has the following fields:
 
 To be updated.
 
-### View modes
+### View modes {#view-modes}
 The "Article" content type has the following view modes configured:
 * Full content
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
@@ -49,8 +49,8 @@ To be updated
 
 **Other view modes**
 
-Click [here](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Cards) to see the regions and fields for all the other view modes.
+Click [here](#view-modes) to see the regions and fields for all the other view modes.
 
-Fields assigned for Meta region in the view modes
+<!-- Fields assigned for Meta region in the view modes
 * Published date | Default | Date format: White Label Short Date
-* Article Type
+* Article Type -->
