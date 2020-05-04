@@ -3,12 +3,16 @@
   * [White label](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label)
   * [White label admin](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label-admin-theme)
 * **Content types**
+  * [Article](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article)
   * [Basic page](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Basic-page)
-  * [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
-  * [Project](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project)
   * [Case Study](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Case-Study)
-  * [Resource](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Resource)
+  * [Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Event)
   * [Function](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Function)
+  * [Project](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project)
+  * [Report](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report)
+  * [Report Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report-Content)
+  * [Resource](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Resource)
+  * [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
 * **Fields**
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
