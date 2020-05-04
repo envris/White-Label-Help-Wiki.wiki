@@ -13,5 +13,7 @@ Your detailed (longer), non-technical description for content editor & site admi
 ## Technical description
 
 Field name: field_components
+
 Field type: Entity reference revisions | Paragraphs
+
 Limit: Unlimited
