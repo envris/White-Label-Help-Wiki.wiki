@@ -6,6 +6,8 @@ To be updated.
 
 ## Detailed description
 
+### Fields
+
 To be updated.
 
 ### View modes
