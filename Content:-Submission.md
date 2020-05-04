@@ -9,12 +9,14 @@ Content type **Submission** which will be submitted by persons who are not the m
 Content editors and site admins can add the submission from "Content > Add content > Submission" (/node/add/submission).
 
 The "Submission" content type has the following fields:
-* Title : Title of the submission.
-* Components : A set of paragraphs for the main content of the submission page.
-* CTA : The “Read More” link text when displayed in a list.
-* Description : Short description about the submission.
-* Updated date : Last updated date of the submission.
-* Published date : Published date of the submission.
+The "Article" content type has the following fields:
+
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the page.
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the page.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs/components for the main content of the page.
+* [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
+* [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
 * Attachments : Document attachments for the submission.
 * Submitted by : Submitter name.
 * Consultation : Consultation related to the submission.
