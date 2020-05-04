@@ -16,14 +16,28 @@
 * **Fields**
   * Node
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title)
-    * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components)
+    * [Article Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Article-Type)
+    * [Resource Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type)
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description)
+    * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary)
+    * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail)
+    * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA)
+    * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components)
+    * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments)
+    * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components)
+    * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes)
+    * [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs)
+    * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislation)
+    * [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions)
+    * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences)
+    * [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Relevant-Parties)
+    * [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With)
+    * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags)
     * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date)
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
-    * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA)
-    * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail)
     * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status)
     * [Superseded-by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by)
+  * Media
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
 * **Media**
