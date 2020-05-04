@@ -12,6 +12,6 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 ## Technical description
 
-Field name: field_description
-
-Field type: Text (plain, long)
+The "Description" field properties:
+* Machine name : field_description
+* Field type : Text (plain, long)
