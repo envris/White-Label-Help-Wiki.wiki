@@ -1,6 +1,6 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+A set of paragraphs/components for the main content of the page.
 
 ***
 
@@ -12,4 +12,6 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+Field name: field_components
+Field type: Entity reference revisions | Paragraphs
+Limit: Unlimited
