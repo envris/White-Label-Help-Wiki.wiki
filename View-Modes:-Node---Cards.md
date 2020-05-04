@@ -58,7 +58,7 @@ List of available view modes and regions for each view mode
 
 Fields assigned for the regions:
 * Image: Thumbnail | Rendered Entity | View mode: View mode: Card / Flag / Teaser thumbnail (base on the view mode)
-* Meta:(Will be different for each content type)
+* Meta:(will be different for each content type)
 * Heading: Title | Default
 * Detail: Description | Plain text
 * CTA: CTA | Plain text
