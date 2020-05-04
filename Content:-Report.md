@@ -6,7 +6,7 @@ Content type **Report** for report pages.
 
 ## Detailed description
 
-Content editors and site admins can add the basic page from "Content > Add content > Report" (/node/add/govcms_standard_page).
+Content editors and site admins can add the basic page from "Content > Add content > Report" (/node/add/report).
 
 ### Fields
 
