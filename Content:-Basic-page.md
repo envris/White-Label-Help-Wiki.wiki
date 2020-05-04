@@ -48,7 +48,7 @@ Package: Core
 
 As listed above.
 
-**Specific field configuration for this content type**
+**Specific field configuration for Basic Page**
 
 * Superseded by : Entity Reference | Node: Article, Basic Page, Case Study, Event, Function, Project, Report, Report Content, Resource, Submission 
 
