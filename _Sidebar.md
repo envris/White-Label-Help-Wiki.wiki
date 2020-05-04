@@ -37,6 +37,7 @@
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
     * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status)
     * [Superseded-by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by)
+    * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
   * Media
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
