@@ -57,6 +57,7 @@ List of available view modes and regions for each view mode
   * Detail
 
 For cards and flags view mode, the whole card will link to the content.
+
 For the teasers and search result view mode, only the Heading will link to the content.
 ***
 
