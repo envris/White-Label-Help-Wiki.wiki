@@ -1,6 +1,6 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+Published date of the page.
 
 ***
 
@@ -12,4 +12,6 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The "Published date" field properties:
+* Machine name : field_published_date
+* Field type : Date | Date & time
