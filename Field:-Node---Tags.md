@@ -1,6 +1,6 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+Tag to categorise the page.
 
 ***
 
@@ -12,4 +12,7 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The "Tags" field properties:
+* Machine name : field_tags
+* Field type : Entity Reference | Taxonomy | Tag
+* Limit: unlimited
