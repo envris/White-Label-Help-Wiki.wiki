@@ -9,15 +9,16 @@ Content type **Function** for department regulatory functions.
 Content editors and site admins can add the function from "Content > Add content > Function" (/node/add/function).
 
 The "Function" content type has the following fields:
-* Title : Title of the function.
-* Components : A set of paragraphs for the main content of the function page.
+
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the page.
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the page.
+* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs/components for the main content of the page.
+* [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
+* [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
 * Summary: Summary content of this function.
-* Description : Short description about the function.
-* Updated date : Last updated date of the function.
-* Published date : Published date of the function.
 * Superseded by : Superseded by other function.
-* CTA : The “Read More” link text when displayed in a list.
-* Thumbnail : The thumbnail image when displayed in a list.
 * Search Exclude : Exclude this function from search results.
 * Status : Status of the function.
 * Themes : Theme to categorise the function.
