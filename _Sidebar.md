@@ -49,5 +49,5 @@
   * [Timeline Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event)
 * **View modes**
   * Node
-    * [Full Content](https://github.com/envris/White-Label-Help-Wiki/wiki/View modes:-Node---Full-Content)
+    * [Full Content](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Full-Content)
 * **Other**
