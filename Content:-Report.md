@@ -12,25 +12,7 @@ Content editors and site admins can add the basic page from "Content > Add conte
 
 The "Report" content type has the following fields:
 
-* Title : Title of the page.
-* ISBN (Document ID) :
-* Copyright : Copyright information for the report.
-* Updated date : Last updated date of the page.
-* Temporal Range: 
-* Published date : Published date of the page.
-* CTA : The “Read More” link text when displayed in a list.
-* Summary: Short summation of the report.
-* Thumbnail : The thumbnail image when displayed in a list.
-* Attachments: 
-* Components:
-* Legislation:
-* Programs:
-* Consultations:
-* Associated With:
-* Resource Type:
-* Authors:
-* Status : Status of the page.
-* Superseded by : Superseded by other content.
+TBD.
 
 ### View modes
 
