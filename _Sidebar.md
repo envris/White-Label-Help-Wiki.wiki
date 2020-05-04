@@ -50,4 +50,5 @@
 * **View modes**
   * Node
     * [Full Content](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Full-Content)
+    * [Cards view modes](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Cards)
 * **Other**
