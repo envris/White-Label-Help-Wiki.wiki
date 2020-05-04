@@ -9,14 +9,14 @@ Content type **Case Study**. A case study of a topic, typically embedded into an
 Content editors and site admins can add the case study from "Content > Add content > Case Study" (/node/add/case_study).
 
 The "Case Study" content type has the following fields:
-* Title : Title of the case study.
-* Components : A set of paragraphs for the main content of the case study page.
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the page.
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the page.
+* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs/components for the main content of the page.
+* [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
+* [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
 * Summary: Summary content of the case study.
-* Description : Short description about the case study.
-* Updated date : Last updated date of the case study.
-* Published date : Published date of the case study.
-* CTA : The “Read More” link text when displayed in a list.
-* Thumbnail : The thumbnail image when displayed in a list.
 * Search Exclude : Exclude this case study from search results.
 * Status : Status of the case study.
 * Themes : Theme to categorise the case study.
