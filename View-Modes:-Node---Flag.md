@@ -19,7 +19,7 @@ The Flag view mode has the following regions:
 
 The Flag view mode is configured on the following nodes:
 
-#### [Basic Page][basic-page-link], [Case Study][case-study-link], [Function][function-link], [Project][project-link], [Report Content][report-content-link]
+#### [Basic Page][basic-page-link], [Case Study][case-study-link], [Function][function-link], [Project][project-link], [Report Content][report-content-link], [Submission][submission-link]
 * **Meta**: (Blank)
 * **Heading**: [Title][title-link]
 * **Detail**: [Description][description-link]
