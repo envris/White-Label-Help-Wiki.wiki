@@ -35,9 +35,9 @@ The "Basic page" content type has the following fields:
 
 ### View modes
 
-The "Basic page" content type has the following view modes configured:
+The "Basic Page" content type has the following view modes configured:
 
-* Full content
+* Full Content
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
