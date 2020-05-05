@@ -27,6 +27,17 @@ The "Article" content type has the following fields:
 * Programs :  Program to categorise the submission.
 * Meta Tags: Meta tags information for this submission page.
 
+### View modes
+
+The "Submission" content type has the following view modes configured:
+
+* Full Content
+* [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
+* [Flag](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag)
+* [Card Basic](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Basic)
+* [Teaser](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser)
+* [Search Result](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Search-Result)
+
 ***
 
 ## Technical description
