@@ -40,6 +40,9 @@
     * [Superseded-by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by)
     * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
     * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
+    * [Event Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Event-Location)
+    * [Start Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Start-Date)
+    * [End Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
   * Media
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
