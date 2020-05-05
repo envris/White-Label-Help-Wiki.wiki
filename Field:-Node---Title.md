@@ -1,12 +1,12 @@
 ## Brief description
 
-Title of the page.
+The "Title" field.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+To be updated.
 
 ***
 
@@ -14,5 +14,5 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 The "Title" field properties:
 
-* Machine name: field_title
+* Machine name: title
 * Field type: Text (plain)
