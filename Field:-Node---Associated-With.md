@@ -1,6 +1,6 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+The content related to this page.
 
 ***
 
@@ -12,4 +12,8 @@ Your detailed (longer), non-technical description for content editor & site admi
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The "Accociated With" field properties:
+
+* Machine name: field_associated_with
+* Field type: Entity reference | Content
+* Limit: Unlimited
