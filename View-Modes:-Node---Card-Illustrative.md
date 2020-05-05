@@ -52,7 +52,16 @@ The Card Illustrative view mode is configured on the following nodes:
 
 ## Technical description
 
-Your detailed technical description goes here.
+The field properties are as follow:
+
+### [Title][title-link]
+* Wrapper: h2
+* Link: no
+
+### [Thumbnail][thumbnail-link]
+### [Description][description-link]
+### [CTA][cta-link]
+
 
 <!-- Node link references -->
 [article-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article
