@@ -6,10 +6,15 @@ The Media component.
 
 ## Detailed description
 
-To be added soon.
+The "Media" component has the following field:
+
+* Media: Add media (image, video, audio, etc.) to the component.
+
 
 ***
 
 ## Technical description
 
-To be added soon.
+Field types:
+
+* Media: Entity Reference | Media
