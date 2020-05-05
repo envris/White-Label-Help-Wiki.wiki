@@ -6,10 +6,16 @@ The Carousel component.
 
 ## Detailed description
 
-To be added soon.
+The "Carousel" component has the following field:
+
+* Title: The title of the carousel.
+* Carousel Items: Add images to the carousel.
 
 ***
 
 ## Technical description
 
-To be added soon.
+Field types:
+
+* Title: Text (plain)
+* Carousel Items: Entity Reference Revision | Paragraphs | Unlimited
