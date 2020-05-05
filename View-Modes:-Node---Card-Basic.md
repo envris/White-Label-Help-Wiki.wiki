@@ -17,7 +17,7 @@ The Card Basic view mode has the following regions:
 
 The Card Basic view mode is configured on the following nodes:
 
-#### [Article][article-link], [Basic Page][basic-page-link], [Case Study][case-study-link], [Event][event-link], [Function][function-link], [Project][project-link], [Report][report-link], [Report Content][report-content-link], [Resource][resource-link]
+#### [Article][article-link], [Basic Page][basic-page-link], [Case Study][case-study-link], [Event][event-link], [Function][function-link], [Project][project-link], [Report][report-link], [Report Content][report-content-link], [Resource][resource-link], [Submission][submission-link]
 * **Heading**: [Title][title-link]
 * **CTA**: [CTA][cta-link]
 
