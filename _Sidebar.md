@@ -75,14 +75,18 @@
   * [Accordion Group](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion-Group)
   * [Basic Text](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Basic-Text)
   * [Buttons](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Buttons)
+  * [Carousel](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel)
   * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
   * [Content Block](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content-Block)
   * [Item](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item)
   * [Item List](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item-List)
+  * [Leaflet Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Leaflet-Map)
+  * [Media](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Media)
   * [Node Reference](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Node-Reference)
   * [Quicklink Dropdown](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Quicklink-Dropdown)
   * [Timeline](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline)
   * [Timeline Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event)
+  * [Webform](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Webform)
 * **View modes**
   * Node
     * [Full Content](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Full-Content)
