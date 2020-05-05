@@ -34,7 +34,6 @@
     * [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With)
     * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags)
     * [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations)
-    * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation)
     * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date)
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
     * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status)
