@@ -76,6 +76,7 @@
   * [Basic Text](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Basic-Text)
   * [Buttons](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Buttons)
   * [Carousel](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel)
+  * [Carousel Item](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel-Item)
   * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
   * [Content Block](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content-Block)
   * [Item](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item)
