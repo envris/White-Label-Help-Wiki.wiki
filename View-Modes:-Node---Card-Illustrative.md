@@ -1,6 +1,6 @@
 ## Brief description
 
-The Cards Illustrative view mode.
+The Card Illustrative view mode.
 
 ***
 
