@@ -49,6 +49,13 @@
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title)
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
   * Media
+    * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
+    * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
+    * [CSV File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-File)
+    * [CSV URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-URL)
+    * [JSON File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-File)
+    * [JSON URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-URL)
+    * [CKAN URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CKAN-URL)
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
 * **Media**
