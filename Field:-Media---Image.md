@@ -1,15 +1,18 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+Image of the Media. Media with Image data source will have this Image field.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+To be updated.
 
 ***
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The "Image" field properties:
+
+* Machine name: field_media_image
+* Field type: Image
