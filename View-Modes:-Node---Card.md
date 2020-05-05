@@ -68,6 +68,17 @@ The field properties are as follow:
 * Formatter: Label
 * Link: No
 
+### [Event Start Date][start-date-link]
+* Formatter: Default
+* Date format: White Label Short Date
+
+### [Location][location-link]
+* Formatter: Plain text
+
+### [Resource Type][resource-type-link]
+* Formatter: Label
+* Link: No
+
 
 <!-- Node link references -->
 [article-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article
