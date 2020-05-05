@@ -1,15 +1,19 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+A set of paragraphs/components for the sidebar of the page.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+To be updated.
 
 ***
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
+The "Sitebar Components" field properties:
+
+* Machine name: field_sidebar_components
+* Field type: Entity reference revisions | Paragraphs
+* Limit: Unlimited
