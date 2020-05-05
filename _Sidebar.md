@@ -46,6 +46,7 @@
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
 * **Media**
   * [Audio](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Audio)
+  * [Data visualisation](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Data-Visualisation)
   * [Document](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Document)
   * [Embedded Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Embedded-Map)
   * [Iframe](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Iframe)
