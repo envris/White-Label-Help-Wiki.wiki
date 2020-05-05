@@ -1,0 +1,95 @@
+## Brief description
+
+The Search Result view mode.
+
+***
+
+## Detailed description
+
+### Regions
+
+The Search Result view mode has the following regions:
+
+* **Heading**
+* **Meta**
+* **Detail**
+
+### Nodes
+
+The Search Result view mode is configured on the following nodes:
+
+#### [Basic Page][basic-page-link], [Case Study][case-study-link], [Function][function-link], [Project][project-link], [Report Content][report-content-link], [Submission][submission-link]
+* **Heading**: [Title][title-link]
+* **Meta**: (Blank)
+* **Detail**: [Description][description-link]
+
+#### [Article][article-link]
+* **Heading**: [Title][title-link]
+* **Meta**: [Published Date][published-date-link], [Article Type][article-type-link]
+* **Detail**: [Description][description-link]
+
+#### [Event][event-link]
+* **Heading**: [Title][title-link]
+* **Meta**: [Event Start Date][start-date-link], [Location][location-link]
+* **Detail**: [Description][description-link]
+
+#### [Report][report-link], [Resource][resource-link]
+* **Heading**: [Title][title-link]
+* **Meta**: [Resource Type][resource-type-link]
+* **Detail**: [Description][description-link]
+
+***
+
+## Technical description
+
+The field properties are as follow:
+
+### [Title][title-link]
+* Formatter: Default
+* Link: Yes
+* Wrapper: h2
+
+### [Description][description-link]
+* Formatter: Plain text
+
+### [Published Date][published-date-link]
+* Formatter: Default
+* Date format: White Label Medium Date
+
+### [Article Type][article-type-link]
+* Formatter: Label
+* Link: No
+
+### [Event Start Date][start-date-link]
+* Formatter: Default
+* Date format: White Label Medium Date
+
+### [Location][location-link]
+* Formatter: Plain text
+
+### [Resource Type][resource-type-link]
+* Formatter: Label
+* Link: No
+
+
+<!-- Node link references -->
+[article-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article
+[basic-page-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Basic-page
+[case-study-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Case-Study
+[event-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Event
+[function-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Function
+[project-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project
+[report-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report
+[report-content-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report-Content
+[resource-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Resource
+[submission-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission
+<!-- Field link references -->
+[thumbnail-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail
+[published-date-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date
+[start-date-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Start-date
+[article-type-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Article-Type
+[resource-type-link]:https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type 
+[location-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Location
+[title-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title
+[description-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description
+[cta-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA
