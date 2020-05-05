@@ -31,7 +31,7 @@ The "Report" content type has the following fields:
 * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status)
 : Status of the page.
 * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary)
-: Short summary about the page.
+: Summary content of the page.
 * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments)
 : Media related to the page.
 * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
