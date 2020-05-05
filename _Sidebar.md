@@ -48,6 +48,11 @@
     * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail)
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title)
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
+  * Component
+    * [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading)
+    * [Item Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Image)
+    * [Item Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Summary)
+    * [Item Url](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Url)
   * Media
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
