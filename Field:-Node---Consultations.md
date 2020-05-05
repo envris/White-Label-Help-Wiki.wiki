@@ -1,6 +1,6 @@
 ## Brief description
 
-Consultation to categorise the page.
+Consultation related to the page.
 
 ***
 
