@@ -37,16 +37,4 @@ The "Article" content type has the following view modes configured:
 
 ## Technical description
 
-### Fields
-
 To be updated.
-
-### View modes
-
-**Full Content**
-
-To be updated
-
-**Other view modes**
-
-See view modes above.
