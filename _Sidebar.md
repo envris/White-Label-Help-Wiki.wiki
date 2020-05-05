@@ -43,6 +43,10 @@
     * [Event Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Event-Location)
     * [Start Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Start-Date)
     * [End Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
+    * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary)
+    * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments)
+    * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
+    * [ISBN](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---ISBN)
   * Media
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
