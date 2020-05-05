@@ -1,6 +1,6 @@
 ## Brief description
 
-A set of paragraphs/components for the sidebar of the page.
+A set of paragraphs/components on the sidebar of the page.
 
 ***
 
