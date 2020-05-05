@@ -45,6 +45,7 @@
     * [End Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
     * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
     * [ISBN](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---ISBN)
+    * [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Report-Content-Type)
   * Media
   * Taxonomy
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
