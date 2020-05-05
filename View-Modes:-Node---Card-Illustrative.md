@@ -55,12 +55,27 @@ The Card Illustrative view mode is configured on the following nodes:
 The field properties are as follow:
 
 ### [Title][title-link]
+* Formatter: Default
+* Link: No
 * Wrapper: h2
-* Link: no
 
 ### [Thumbnail][thumbnail-link]
+* Formatter: Render Entity
+* View mode: Card
+
 ### [Description][description-link]
+* Formatter: Plain text
+
 ### [CTA][cta-link]
+* Formatter: Plain text
+
+### [Published Date][published-date-link]
+* Formatter: Default
+* Date format: White Label Short Date
+
+### [Article Type][article-type-link]
+* Formatter: Label
+* Link: No
 
 
 <!-- Node link references -->
