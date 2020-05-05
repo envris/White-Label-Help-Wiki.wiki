@@ -1,6 +1,6 @@
 ## Brief description
 
-A short summary about the component.
+A short summary about the Item component.
 
 ***
 
