@@ -79,5 +79,13 @@
   * Node
     * [Full Content](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Full-Content)
     * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
-    * [Cards view modes](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Cards)
+    * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
+    * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
+    * [Flag](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag)
+    * [Card Basic Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Basic-Illustrative)
+    * [Card Basic](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Basic)
+    * [Teaser Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser-Illustrative)
+    * [Teaser](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser)
+    * [Embed](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Embed)
+    * [Search Result](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Search-Result)
 * **Other**
