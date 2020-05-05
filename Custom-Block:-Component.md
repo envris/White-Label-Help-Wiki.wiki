@@ -13,16 +13,16 @@ Content editors and site admins can add the component block from "Structure > Bl
 The "Component" block has the following fields:
 
 * Components : Has the following paragraphs/components to add to the block.
-  * Accordion Group
-  * Content
-  * Item List
-  * Node List
-  * Leaflet Map
-  * Quicklinks
-  * Timeline
-  * Carousel
-  * Media
-  * Webform
+  * [Accordion Group](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion-Group)
+  * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
+  * [Item List](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item-List)
+  * [Node List](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Node-List)
+  * [Leaflet Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Leaflet-Map)
+  * [Quicklink Dropdown](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Quicklink-Dropdown)
+  * [Timeline](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline)
+  * [Carousel](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel)
+  * [Media](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Media)
+  * [Webform](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Webform)
 
 ***
 
