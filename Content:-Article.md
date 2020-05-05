@@ -25,31 +25,31 @@ The "Article" content type has the following fields:
 * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
 : Last updated date of the page.
 * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components)
-: 
+: A set of paragraphs/components on the sidebar of the page.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
-: 
+: Meta tags information for the page.
 * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
-: 
+: Exclude the page from search results.
 * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes)
-: 
+: Theme to categorise the page.
 * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags)
-: 
+: Tag to categorise the page.
 * [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions)
-: 
+: Region to categorise the page.
 * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences)
-: 
+: Audience to categorise the page.
 * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations)
-: 
+: Legislation to categorise the page.
 * [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties)
-: 
+: Party (organisation) to categorise the page.
 * [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs)
-: 
+: Program to categorise the page.
 * [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations)
-: 
+: Consultation related to the page.
 * [Article type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Article-Type)
-: 
+: The type of article to categorise the page.
 * [About](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With)
-: 
+: The content related to this page.
 
 ### View modes
 The "Article" content type has the following view modes configured:
