@@ -1,6 +1,6 @@
 ## Brief description
 
-The "Title" field.
+The title of the page.
 
 ***
 
