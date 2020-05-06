@@ -115,4 +115,5 @@
     * [Teaser](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser)
     * [Embed](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Embed)
     * [Search Result](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Search-Result)
+    * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Icon)
 * **Other**
