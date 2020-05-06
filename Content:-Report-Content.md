@@ -59,3 +59,7 @@ The "Report Content" content type has the following view modes configured:
 ## Technical description
 
 Package: Report
+
+### Fields
+
+As listed above.
