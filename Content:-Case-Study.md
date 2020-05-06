@@ -35,7 +35,29 @@ The "Case Study" content type has the following fields:
 
 The "Case Study" content type has the following view modes configured:
 
-* Full Content
+#### Full Content
+
+The Full Content view mode of Case Study content type is configured as follow:
+
+* Main Content
+  * Components
+* Sidebar Right
+  * Sidebar Components
+  * Published
+  * Last updated
+  * Status
+  * Involved parties
+  * Themes
+  * Relevant programs
+  * Time period
+  * Regions
+  * Relevant legislation
+  * Audience
+  * Tagged with
+  * Associated with
+
+#### Others
+
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
