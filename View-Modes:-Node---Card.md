@@ -45,7 +45,7 @@ The Card view mode is configured on the following nodes:
 
 ### Components
 
-The Card Illustrative view mode is configured on the following components:
+The Card view mode is configured on the following components:
 
 #### [Item][component-item-link]
 * **Meta**: (Blank)
