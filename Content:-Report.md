@@ -80,55 +80,9 @@ The "Report" content type has the following view modes configured:
 
 ## Technical description
 
-Package: Core
+Package: Report
 
 ### Field Types
 
 As listed above.
 
-### View modes
-
-* Full content
-  * _To be updated_
-* Card Illustrative
-  * Image: Thumbnail | Rendered Entity | View mode: Card thumbnail
-  * Meta: Resource Type | Label | No link
-  * Heading: Title | Default
-  * Detail: Description | Plain text
-  * CTA: CTA | Plain text | link to content
-* Card
-  * Meta: Resource Type | Label | No link
-  * Heading: Title | Default
-  * Detail: Description | Plain text
-  * CTA: CTA | Plain text
-* Flag Illustrative
-  * Image: Thumbnail | Rendered Entity | View mode: Flag thumbnail
-  * Meta: Resource Type | Label | No link
-  * Heading: Title | Default
-  * Detail: Description | Plain text
-  * CTA: CTA | Plain text | link to content
-* Flag
-  * Meta: Resource Type | Label | No link
-  * Heading: Title | Default
-  * Detail: Description | Plain text
-  * CTA: CTA | Plain text | link to content
-* Card Basic Illustrative
-  * Image: Thumbnail | Rendered Entity | View mode: Card thumbnail
-  * Heading: Title | Default
-  * CTA: CTA | Plain text | link to content
-* Card Basic
-  * Heading: Title | Default
-  * CTA: CTA | Plain text | link to content
-* Teaser Illustrative
-  * Image: Thumbnail | Rendered Entity | View mode: Teaser thumbnail
-  * Heading: Title | Default | Link to content
-  * Meta: Resource Type | Label | No link
-  * Detail: Description | Plain text
-* Teaser
-  * Heading: Title | Default | Link to content
-  * Meta: Resource Type | Label | No link
-  * Detail: Description | Plain text
-* Search Result
-  * Heading: Title | Default | Link to content
-  * Meta: Resource Type | Label | No link
-  * Detail: Description | Plain text
