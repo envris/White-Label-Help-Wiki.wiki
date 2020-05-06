@@ -38,38 +38,59 @@ The Teaser view mode is configured on the following nodes:
 * **Meta**: [Resource Type][resource-type-link]
 * **Detail**: [Description][description-link]
 
+### Components
+
+The Teaser view mode is configured on the following components:
+
+#### [Item][component-item-link]
+* **Heading**: [Heading][component-heading-link]
+* **Meta**: (Blank)
+* **Detail**: [Description][component-item-summary-link]
+
 ***
 
 ## Technical description
 
-The field properties are as follow:
+### Nodes
 
-### [Title][title-link]
+The node's field properties are as follow:
+
+#### [Title][title-link]
 * Formatter: Default
 * Link: Yes
 * Wrapper: h2
 
-### [Description][description-link]
+#### [Description][description-link]
 * Formatter: Plain text
 
-### [Published Date][published-date-link]
+#### [Published Date][published-date-link]
 * Formatter: Default
 * Date format: White Label Medium Date
 
-### [Article Type][article-type-link]
+#### [Article Type][article-type-link]
 * Formatter: Label
 * Link: No
 
-### [Event Start Date][start-date-link]
+#### [Event Start Date][start-date-link]
 * Formatter: Default
 * Date format: White Label Medium Date
 
-### [Location][location-link]
+#### [Location][location-link]
 * Formatter: Plain text
 
-### [Resource Type][resource-type-link]
+#### [Resource Type][resource-type-link]
 * Formatter: Label
 * Link: No
+
+### Components
+
+The component's field properties are as follow:
+
+#### [Heading][component-heading-link]
+* Formatter: Plain text
+
+#### [Description][component-item-summary-link]
+* Formatter: Default
 
 
 <!-- Node link references -->
@@ -93,3 +114,10 @@ The field properties are as follow:
 [title-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title
 [description-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description
 [cta-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA
+<!-- Component link references -->
+[component-item-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item
+<!-- Component field link references -->
+[component-item-image-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Image
+[component-heading-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading
+[component-item-summary-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Summary
+[component-item-url-link]: https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Url
