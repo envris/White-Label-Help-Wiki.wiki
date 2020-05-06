@@ -55,4 +55,6 @@ The "Basic Page" content type has the following view modes configured:
 
 Package: Core
 
+### Fields
 
+As listed above.
