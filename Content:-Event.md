@@ -75,3 +75,7 @@ The "Event" content type has the following view modes configured:
 ## Technical description
 
 Package: Core
+
+### Fields
+
+As listed above.
