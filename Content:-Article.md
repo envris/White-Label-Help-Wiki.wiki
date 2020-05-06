@@ -52,8 +52,29 @@ The "Article" content type has the following fields:
 : The content related to this page.
 
 ### View modes
+
 The "Article" content type has the following view modes configured:
-* Full Content
+
+#### Full Content
+
+The Full Content view mode of Article content type is configured as follow:
+
+* Main Content
+  * Components
+* Sidebar Right
+  * Sidebar Components
+  * Published
+  * Last updated
+  * Involved parties
+  * Themes
+  * Relevant programs
+  * Regions
+  * Relevant legislation
+  * Audience
+  * Tagged with
+
+#### Others
+
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
