@@ -89,4 +89,4 @@ The Full Content view mode of Article content type is configured as follow:
 
 ## Technical description
 
-To be updated.
+Package: Core
