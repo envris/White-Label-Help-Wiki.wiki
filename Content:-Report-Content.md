@@ -58,4 +58,4 @@ The "Report Content" content type has the following view modes configured:
 
 ## Technical description
 
-To be updated.
+Package: Report
