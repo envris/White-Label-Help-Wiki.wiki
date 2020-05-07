@@ -31,7 +31,23 @@ The "Article" content type has the following fields:
 
 The "Submission" content type has the following view modes configured:
 
-* Full Content
+#### Full Content
+
+The Full Content view mode of Article content type is configured as follow:
+
+* Main Content
+  * Components
+* Sidebar Right
+  * Download
+  * In response to
+  * Submitted by
+  * Themes
+  * Regions
+  * Audience
+  * Tagged with
+
+#### Others
+
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag)
 * [Card Basic](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Basic)
