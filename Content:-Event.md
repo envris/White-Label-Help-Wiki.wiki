@@ -59,9 +59,9 @@ The "Event" content type has the following fields:
 
 The "Event" content type has the following view modes configured:
 
-#### Full Content
+#### Full Content - White Label Sidebar Right
 
-The Full Content view mode of Event content type is configured as follow:
+The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Location
