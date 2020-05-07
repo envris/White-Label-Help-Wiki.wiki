@@ -46,7 +46,7 @@ The Full Content view mode of Article content type is configured as follow:
 * Main Content
   * Components
 * Sidebar Right
-  * Attachments
+  * Download
   * Sidebar Components
   * Resource type
   * Published
