@@ -37,9 +37,16 @@ The "Basic page" content type has the following fields:
 
 The "Basic Page" content type has the following view modes configured:
 
-#### Full Content
+#### Full Content - White Label One Column
 
-The Full Content view mode of Basic Page content type is configured as follow:
+The Full Content - White Label One Column is configured as follow:
+
+* Main Content
+  * Components
+
+#### Full Content - White Label Sidebar Right
+
+The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Components
