@@ -31,9 +31,9 @@ The "Article" content type has the following fields:
 
 The "Submission" content type has the following view modes configured:
 
-#### Full Content
+#### Full Content - White Label Sidebar Right
 
-The Full Content view mode of Article content type is configured as follow:
+The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Components
