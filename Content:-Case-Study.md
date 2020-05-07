@@ -35,9 +35,9 @@ The "Case Study" content type has the following fields:
 
 The "Case Study" content type has the following view modes configured:
 
-#### Full Content
+#### Full Content - White Label Sidebar Right
 
-The Full Content view mode of Case Study content type is configured as follow:
+The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Components
