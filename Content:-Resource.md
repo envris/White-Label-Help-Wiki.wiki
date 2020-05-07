@@ -39,7 +39,32 @@ The "Resource" content type has the following fields:
 
 The "Resource" content type has the following view modes configured:
 
-* Full Content
+#### Full Content
+
+The Full Content view mode of Article content type is configured as follow:
+
+* Main Content
+  * Components
+* Sidebar Right
+  * Attachments
+  * Sidebar Components
+  * Resource type
+  * Published
+  * Last updated
+  * Status
+  * Superseded by
+  * Involved parties
+  * Themes
+  * Relevant programs
+  * Time period
+  * Regions
+  * Relevant legislation
+  * Audience
+  * Tagged with
+  * Associated with
+
+#### Others
+
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
