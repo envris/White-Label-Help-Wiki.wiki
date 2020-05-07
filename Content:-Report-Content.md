@@ -43,7 +43,24 @@ The "Report Content" content type has the following fields:
 
 The "Report Content" content type has the following view modes configured:
 
-* Full Content
+#### Full Content - White Label Sidebar Right
+
+The Full Content - White Label Sidebar Right is configured as follow:
+
+* Main Content
+  * Components
+* Sidebar Right
+  * Book Navigation
+  * Sidebar Components
+  * Authors
+  * Involved parties
+  * Themes
+  * Regions
+  * Audience
+  * Tagged with
+
+#### Others
+
 * [Card Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card-Illustrative)
 * [Card](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Card)
 * [Flag Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Flag-Illustrative)
