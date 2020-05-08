@@ -7,10 +7,10 @@ When creating or editing a content page, content editor can add one or more comp
 ## Detailed description
 
 To add "Content" component to a page, choose "Add Content" from the "Components" field and then fill the details:
-* Title : This title will be used in the CMS only
-* Heading: The heading text that will appear on the component
-* Body: Main content of the component:
-* Read More: CTA button that can link to internal or external page.
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title) : This title will be used in the CMS only
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): The heading text that will appear on the component
+* [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body): Main content of the component
+* [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More): CTA button that can link to internal or external page.
 * Sensible styling options: (to be added)
 
 ***
@@ -19,8 +19,5 @@ To add "Content" component to a page, choose "Add Content" from the "Components"
 
 Paragraph machine name: content
 
-Field types:
-* Title: field_title, Text (Plain)
-* Heading: field_heading, Text (Plain)
-* Body: field_body, Text (Formatted, long)
-* Read more: field_read_more, Link (Both external & internal links)
+### Fields
+As listed above.
