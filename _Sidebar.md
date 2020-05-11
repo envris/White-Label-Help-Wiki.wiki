@@ -50,11 +50,15 @@
     * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
   * Component
     * [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body)
+    * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Caption)
+    * [Geo json URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-json-URL)
+    * [Geo json Input](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-json-Input)
     * [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading)
     * [Item Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Image)
     * [Item Info](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Info)
     * [Item Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Summary)
     * [Item Url](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Url)
+    * [Map bounds](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Map-bounds)
     * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More)
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title)
   * Media
