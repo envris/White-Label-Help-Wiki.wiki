@@ -6,7 +6,7 @@ The title of the component.
 
 ## Detailed description
 
-To be updated.
+This will be used in CMS when previewing the component. The title will also being used for anchor name in the front end.
 
 ***
 
