@@ -87,6 +87,10 @@ The Full Content - White Label Sidebar Right is configured as follow:
 
 ***
 
+### URL Pattern
+
+The "Article" content type does have a URL pattern configured: [URL Aliases]
+
 ## Technical description
 
 Package: Core
