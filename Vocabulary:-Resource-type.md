@@ -15,6 +15,10 @@ The "Resource type" vocabulary has the following fields:
 * Description : Short description about the resource type
 * Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
+### URL Pattern
+
+The "Resource type" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
