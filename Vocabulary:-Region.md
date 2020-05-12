@@ -16,6 +16,10 @@ The "Region" vocabulary has the following fields:
 * Geospatial (geo-json) : GeoJSON data for the location. This field accept text data in GeoJSON format. Go to https://geojson.org/ and http://geojson.io/ for more information and examples.
 * Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
+### URL Pattern
+
+The "Region" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
