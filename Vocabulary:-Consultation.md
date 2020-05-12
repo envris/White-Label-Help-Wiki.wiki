@@ -24,6 +24,10 @@ The "Consultation" vocabulary has the following fields:
 * Sticky at top of lists: Promote this consultation to top of lists.
 * Meta tags: Add meta tags information for this consultation page.
 
+### URL Pattern
+
+The "Consultation" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
