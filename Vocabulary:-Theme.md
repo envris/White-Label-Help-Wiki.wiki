@@ -15,6 +15,10 @@ The "Theme" vocabulary has the following fields:
 * Description : Short description about the theme.
 * Icon: Icon for the theme page.
 
+### URL Pattern
+
+The "Theme" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
