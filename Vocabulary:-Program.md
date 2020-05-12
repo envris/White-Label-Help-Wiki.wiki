@@ -20,6 +20,10 @@ The "Program" vocabulary has the following fields:
 * CTA: The “Read More” link text when displayed in a list.
 * Search Exclude : Exclude this program from the search results.
 
+### URL Pattern
+
+The "Program" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
