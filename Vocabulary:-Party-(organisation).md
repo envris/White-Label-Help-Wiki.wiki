@@ -23,6 +23,10 @@ The "Party" vocabulary has the following fields:
 
 "Relations" field can be used to set an individual as the child terms of the organisation.
 
+### URL Pattern
+
+The "Party" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
