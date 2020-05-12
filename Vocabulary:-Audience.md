@@ -21,6 +21,9 @@ The "Audience" vocabulary has the following fields:
 * Search Exclude : Exclude this audience from the search results.
 * Sticky at top of lists: Promote this audience to top of lists.
 * Meta tags: Add meta tags information for this audience page.
+### URL Pattern
+
+The "Audience" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
 
 ***
 
