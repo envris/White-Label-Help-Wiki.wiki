@@ -73,7 +73,7 @@ The Full Content - White Label Sidebar Right is configured as follow:
 
 ### URL Pattern
 
-The "Report" content type has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+The "Report Content" content type has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
 
 ***
 
