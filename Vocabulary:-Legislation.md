@@ -16,6 +16,10 @@ The "Legislation" vocabulary has the following fields:
 * URL: External URL that link to the legislation.
 * Search Exclude (on by default) : Exclude this legislation from the search results.
 
+### URL Pattern
+
+The "Legislation" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
