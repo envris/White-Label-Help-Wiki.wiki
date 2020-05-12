@@ -16,6 +16,10 @@ The "Report Content Type" vocabulary has the following fields:
 * Display As: The style used for the report content type.
 * Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
+### URL Pattern
+
+The "Report Content Type" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
