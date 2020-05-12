@@ -35,31 +35,31 @@ URL Pattern: `submission/[node:title]`
 
 ## Taxonomy Types
 
-### Article Type
+### [Article Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Article-type)
 URL Pattern: `article-type/[term:name]`
 
-### Audience
+### [Audience](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Audience)
 URL Pattern: `audience/[term:name]`
 
-### Consultation
+### [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Consultation)
 URL Pattern: `consultation/[term:name]`
 
-### Legislation
+### [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Legislation)
 URL Pattern: `legislation/[term:name]`
 
-### Party
+### [Party](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Party-(organisation))
 URL Pattern: `party/[term:name]`
 
-### Program
+### [Program](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Program)
 URL Pattern: `program/[term:name]`
 
-### Region
+### [Region](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Region)
 URL Pattern: `region/[term:name]`
 
-### Report Content Type
+### [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Report-Content-Type)
 URL Pattern: `report-content-type/[term:name]`
 
-### Resource Type
+### [Resource Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Resource-type)
 URL Pattern: `resource-type/[term:name]`
 
 ### Status
@@ -68,5 +68,5 @@ URL Pattern: `status/[term:name]`
 ### Tag
 URL Pattern: `tag/[term:name]`
 
-### Theme
+### [Theme](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Theme)
 URL Pattern: `themes/[term:name]`
