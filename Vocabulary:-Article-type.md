@@ -15,6 +15,10 @@ The "Article Type" vocabulary has the following fields:
 * Description : Short description about the article type
 * Search Exclude (on by default) : Exclude this article type from the search results.
 
+### URL Pattern
+
+The "Article type" vocabulary has a [URL pattern](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases) configured.
+
 ***
 
 ## Technical description
