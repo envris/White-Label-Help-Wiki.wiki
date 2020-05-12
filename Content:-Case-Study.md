@@ -69,8 +69,12 @@ The Full Content - White Label Sidebar Right is configured as follow:
 * [Embed](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Embed)
 * [Search Result](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Search-Result)
 
-***
 
+## URL Pattern
+
+The "Case Study" content type has a URL pattern configured: [URL Aliases](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases)
+
+***
 ## Technical description
 
 Package: Case Study
