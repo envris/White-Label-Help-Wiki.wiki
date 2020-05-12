@@ -1,36 +1,36 @@
 These content types and taxonomy types have URL patterns configured so that content can be created with automatic URL alias support.
 
 ## Content Types
-### Article
+### [Article](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article)
 URL Pattern: `article/[node:title]`
 
 Example: http://domainname/article/Important_Article_1
 
-### Basic Page
+### [Basic Page](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Basic-page)
 URL Pattern: `[node:menu-link:parents:join-path]/[node:title]`
 
-### Case Study
+### [Case Study](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Case-Study)
 URL Pattern: `case-study/[node:title]`
 
-### Event
+### [Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Event)
 URL Pattern: `event/[node:title]`
 
-### Function
+### [Function](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Function)
 URL Pattern: `function/[node:title]`
 
-### Project
+### [Project](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Project)
 URL Pattern: `project/[node:title]`
 
-### Report
+### [Report](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report)
 URL Pattern: `report/[node:title]`
 
-### Report Content
+### [Report Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Report-Content)
 URL Pattern: `report/[node:book:parent]/[node:title]`
 
-### Resource
+### [Resource](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Resource)
 URL Pattern: `resource/[node:title]`
 
-### Submission
+### [Submission](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission)
 URL Pattern: `submission/[node:title]`
 
 ## Taxonomy Types
