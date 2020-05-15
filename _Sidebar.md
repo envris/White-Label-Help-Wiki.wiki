@@ -125,3 +125,4 @@
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Icon)
 * **Other**
   * [URL Aliases](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases)
+  * [Content Moderation](https://github.com/envris/White-Label-Help-Wiki/wiki/Content-Moderation)
