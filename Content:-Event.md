@@ -28,10 +28,8 @@ The "Event" content type has the following fields:
 : A set of paragraphs/components on the sidebar of the page.
 * [Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Event-Location)
 : The location of an event.
-* [Start date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Start-Date)
-: The start date of an event.
-* [End date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
-: The end date of an event.
+* [Event date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Event-Date)
+: The start and end date of an event.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
 : Meta tags information for the page.
 * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
@@ -65,8 +63,7 @@ The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Location
-  * Start date
-  * End date
+  * Event date
   * Components
 * Sidebar Right
   * Sidebar Components
