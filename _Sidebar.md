@@ -113,6 +113,7 @@
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description)
     * [Display as](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Display-as)
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
+    * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Image)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name)
     * [Search-Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude)
 * **View modes**
