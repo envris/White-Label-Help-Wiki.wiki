@@ -74,6 +74,7 @@
     * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date)
     * [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions)
     * [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Report-Content-Type)
+    * [Report settings](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Report-settings)
     * [Resource Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type)
     * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
     * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components)
