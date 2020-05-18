@@ -6,7 +6,7 @@ Meta tags information for the page.
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+The meta tags information will have a pre-configured default values. Content editor can alter the information in the meta tags section when editing the page.
 
 ***
 
