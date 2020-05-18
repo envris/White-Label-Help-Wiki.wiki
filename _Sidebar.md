@@ -111,6 +111,7 @@
   * Taxonomy
     * [Consultation period](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Consultation-period)
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description)
+    * [Display as](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Display-as)
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name)
     * [Search-Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude)
