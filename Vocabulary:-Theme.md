@@ -13,14 +13,14 @@ Click "Add term" to add new theme or click "Edit" to edit one of the existing th
 The "Theme" vocabulary has the following fields:
 * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name) : Name of the theme.
 * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description) : Short description about the theme.
-* Body: Body content for the theme page.
-* Icon: Icon for the theme page.
-* Summary: Summary of theme.
-* CTA: The “Read More” link text when displayed in a list.
-* Thumbnail: Thumbnail image when displayed in a list.
+* [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Body): Body content for the theme page.
+* [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon): Icon for the theme page.
+* [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Summary): Summary of theme.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---CTA): The “Read More” link text when displayed in a list.
+* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Thumbnail): Thumbnail image when displayed in a list.
 * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude) : Exclude this theme from the search results.
-* Sticky at top of lists: Promote this theme to top of lists.
-* Meta tags: Add meta tags information for this theme page.
+* [Sticky](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Sticky-at-top-of-lists) at top of lists: Promote this theme to top of lists.
+* [Meta tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Meta-Tags): Add meta tags information for this theme page.
 
 ### URL Pattern
 
@@ -34,8 +34,3 @@ Package: Personas
 
 ### Fields
 As listed above
-
-Field types:
-* Name : Default Drupal taxonomy field
-* Description : field_description, Text (plain, long)
-* Icon: field_icon, List (text)
