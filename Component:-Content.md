@@ -13,13 +13,13 @@ To add "Content" component to a page, choose "Add Content" from the "Components"
 * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More): CTA button that can link to internal or external page.
 * Background colour: Background colours can be used to emphasis or differentiate content. The available background colours are:
 
-   * Primary Dark
-   * Primary Light
-   * Primary Tint
-   * Secondary Dark
-   * Secondary Light
-   * Secondary Tint
-   * Accent
+   * Primary Dark: #1f5788
+   * Primary Light: #2a6998
+   * Primary Tint: #f1f6f9
+   * Secondary Dark: #665e50
+   * Secondary Light: #f8f3f2
+   * Secondary Tint: #fbf8f7
+   * Accent: #23636c
 
 ***
 
