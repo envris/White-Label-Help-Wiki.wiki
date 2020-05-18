@@ -66,6 +66,7 @@
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description)
     * [End Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
     * [Event Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Event-Location)
+    * [External link](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---External-link)
     * [ISBN](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---ISBN)
     * [Legislations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations)
     * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
