@@ -113,6 +113,7 @@
     * [Consultation period](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Consultation-period)
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description)
     * [Display as](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Display-as)
+    * [Geospatial](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Geospatial)
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Image)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name)
