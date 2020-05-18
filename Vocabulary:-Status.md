@@ -11,9 +11,9 @@ To view the list of existing taxonomy terms for "Status" vocabulary, go to "Stru
 Click "Add term" to add new location or click "Edit" to edit one of the existing location in the vocabulary.
 
 The "Status" vocabulary has the following fields:
-* Name : Name of the status. E.g. "Archived"
-* Description : Short description about the status
-* Search Exclude (on by default) : This field will be used to exclude this taxonomy term from the search results.
+* [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name) : Name of the status. E.g. "Archived"
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description) : Short description about the status
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude) (on by default) : This field will be used to exclude this taxonomy term from the search results.
 
 ### URL Pattern
 
@@ -25,8 +25,6 @@ The "Status" vocabulary has a [URL pattern](https://github.com/envris/White-Labe
 
 Package: Core
 
-Field types:
-* Name : Default drupal taxonomy field
-* Description : field_description, Text (plain, long)
-* Search Exclude: field_search_exclude, boolean, default true
+### Fields
+As listed above
 
