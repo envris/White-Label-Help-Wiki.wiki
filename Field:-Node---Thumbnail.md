@@ -6,7 +6,7 @@ The thumbnail image when displayed in a list.
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+Content editor can choose the thumbnail from an existing media image or add a new image.
 
 ***
 
