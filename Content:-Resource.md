@@ -13,7 +13,7 @@ The "Resource" content type has the following fields:
 * Components : A set of paragraphs for the main content of the resource page.
 * CTA : The “Read More” link text when displayed in a list.
 * Description : Short description about the resource.
-* Temporal Range:
+* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
 * Updated date : Last updated date of the resource.
