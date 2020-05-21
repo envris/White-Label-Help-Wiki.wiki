@@ -90,9 +90,7 @@ Field Types:
 * Components : field_components, Entity reference revisions | Paragraphs
 * CTA : field_cta, Text (plain)
 * Description : field_description, Text (plain, long), required
-* Temporal Range: Field Group | Detail
-    * Start Date: field_start_date, Date | Date & time
-    * End Date: field_end_date, Date | Date & time
+* Temporal Range: Date Range | Date only
 * Updated date : field_updated_date, Date | Date & time
 * Published date : field_published_date, Date | Date & time
 * Status : field_status, Entity Reference | Taxonomy | Status, limit 1
