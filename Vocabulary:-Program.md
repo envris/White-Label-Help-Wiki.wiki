@@ -19,6 +19,8 @@ The "Program" vocabulary has the following fields:
 * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Thumbnail): Thumbnail image when displayed in a list.
 * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---CTA): The “Read More” link text when displayed in a list.
 * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude) : Exclude this program from the search results.
+* [Sticky at top of lists](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Sticky-at-top-of-lists): Promote this program to top of lists.
+* [Meta tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Meta-Tags): Add meta tags information for this program page.
 
 ### URL Pattern
 
