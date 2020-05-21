@@ -102,7 +102,5 @@ Field Types:
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Associated with : field_associated_with, Entity Reference | Node | Function
 * Meta Tags : field_meta_tags, Meta tags
-* Temporal Range: Field Group | Detail
-    * Start Date: field_start_date, Date | Date & time
-    * End Date: field_end_date, Date | Date & time
+* Temporal Range: Date Range | Date only
 
