@@ -27,7 +27,7 @@ The "Case Study" content type has the following fields:
 * Relevant Parties : Party to categorise the case study.
 * Programs :  Program to categorise the case study.
 * Associated with : Project, Function, Report, Report Content or Resource associated with the case study.
-* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range):
+* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
 
@@ -98,6 +98,4 @@ Field Types:
 * Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
 * Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
 * Associated with : field_associated_with, Entity Reference | Node | Project, Function, Report, Report Content, Resource
-* Temporal Range: Field Group | Detail
-    * Start Date: field_start_date, Date | Date & time
-    * End Date: field_end_date, Date | Date & time
+* Temporal Range: Date Range | Date only
