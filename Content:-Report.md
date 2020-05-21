@@ -24,10 +24,9 @@ The "Report" content type has the following fields:
 : Published date of the page.
 * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date)
 : Last updated date of the page.
-* [Start date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Start-Date)
-: The start date of an event.
-* [End date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---End-Date)
-: The end date of an event.
+* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
+    * Start Date
+    * End Date
 * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status)
 : Status of the page.
 * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary)
