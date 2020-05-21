@@ -13,9 +13,8 @@ Click "Add term" to add new audience or click "Edit" to edit one of the existing
 The "Audience" vocabulary has the following fields:
 * Name : Name of the audience.
 * Description : Short description about the audience.
-* Body: Body content for the audience page.
+* Components: A set of paragraphs for the main content of the audience page.
 * Icon: Icon for the audience page.
-* Image: Image for the audience page.
 * Thumbnail: Thumbnail image when displayed in a list.
 * CTA: The “Read More” link text when displayed in a list.
 * Search Exclude : Exclude this audience from the search results.
@@ -34,9 +33,8 @@ Package: Personas
 Field types:
 * Name : Default Drupal taxonomy field
 * Description : field_description, Text (plain, long)
-* Body: field_body, Text (formatted, long)
+* Components: Entity reference revisions | Paragraphs
 * Icon: field_icon, List (text)
-* Image: field_image, Entity Reference | Media Image
 * Thumbnail: field_thumbnail, Entity Reference | Media Image
 * CTA: field_cta, Text (plain)
 * Search Exclude: field_search_exclude, boolean, default false
