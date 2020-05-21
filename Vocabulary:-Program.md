@@ -11,14 +11,14 @@ To view the list of existing taxonomy terms for "Program" vocabulary, go to "Str
 Click "Add term" to add new program or click "Edit" to edit one of the existing program in the vocabulary.
 
 The "Program" vocabulary has the following fields:
-* Name : Name of the program.
-* Description : Short description about the program.
-* Image: Image for the program page.
-* Components: A set of paragraphs for the main content of the program page.
-* Summary: Summary content for the program page.
-* Thumbnail: Thumbnail image when displayed in a list.
-* CTA: The “Read More” link text when displayed in a list.
-* Search Exclude : Exclude this program from the search results.
+* [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name) : Name of the program.
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description) : Short description about the program.
+* [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Image): Image for the program page.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components): A set of paragraphs for the main content of the program page.
+* [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Summary): Summary content for the program page.
+* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Thumbnail): Thumbnail image when displayed in a list.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---CTA): The “Read More” link text when displayed in a list.
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude) : Exclude this program from the search results.
 
 ### URL Pattern
 
@@ -30,13 +30,6 @@ The "Program" vocabulary has a [URL pattern](https://github.com/envris/White-Lab
 
 Package: Program
 
-Field types:
-* Name : Default Drupal taxonomy field
-* Description : field_description, Text (plain, long)
-* Image: field_image, Entity Reference | Media Image
-* Components: Entity reference revisions | Paragraphs
-* Summary: field_summary, Text (formatted, long)
-* Thumbnail: field_thumbnail, Entity Reference | Media Image
-* CTA: field_cta, Text (plain)
-* Search Exclude: field_search_exclude, boolean, default false
+### Fields
+As listed above
 
