@@ -13,7 +13,7 @@ Click "Add term" to add new theme or click "Edit" to edit one of the existing th
 The "Theme" vocabulary has the following fields:
 * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name) : Name of the theme.
 * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description) : Short description about the theme.
-* [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Body): Body content for the theme page.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components): A set of various components for the main content of the theme page.
 * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon): Icon for the theme page.
 * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Summary): Summary of theme.
 * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---CTA): The “Read More” link text when displayed in a list.
