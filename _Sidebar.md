@@ -120,6 +120,7 @@
     * [JSON URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-URL)
     * [CKAN URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CKAN-URL)
   * Taxonomy
+    * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components)
     * [Consultation period](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Consultation-period)
     * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Description)
     * [Display as](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Display-as)
