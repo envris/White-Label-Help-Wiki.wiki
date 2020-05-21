@@ -13,7 +13,7 @@ Click "Add term" to add new organisation/individual or click "Edit" to edit one 
 The "Party" vocabulary has the following fields:
 * Name : Name of the organisation or individual.
 * Description : Short description about the organisation or individual.
-* Body: Body content for the organisation or individual page.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components): A set of various components for the main content of the page.
 * URL: Internal or external URL that link to the legislation.
 * Image: Image can be used to upload the logo of the organisation.
 * CTA: The “Read More” link text when displayed in a list.
@@ -36,7 +36,7 @@ Package: Personas
 Field types:
 * Name : Default Drupal taxonomy field
 * Description : field_description, Text (plain, long)
-* Body: field_body, Text (formatted, long)
+* Components
 * URL: field_url, Link
 * Image: field_image, Entity Reference | Media Image
 * CTA: field_cta, Text (plain)
