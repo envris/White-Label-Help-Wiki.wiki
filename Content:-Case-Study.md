@@ -16,20 +16,22 @@ The "Case Study" content type has the following fields:
 * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs/components for the main content of the page.
 * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
 * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
-* Summary: Summary content of the case study.
-* Search Exclude : Exclude this case study from search results.
-* Status : Status of the case study.
-* Themes : Theme to categorise the case study.
-* Tags : Tag to categorise the case study.
-* Regions : Region to categorise the case study.
-* Audiences : Audience to categorise the case study.
-* Legislation : Legislation to categorise the case study.
-* Relevant Parties : Party to categorise the case study.
-* Programs :  Program to categorise the case study.
-* Associated with : Project, Function, Report, Report Content or Resource associated with the case study.
+* [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the case study.
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude) : Exclude this case study from search results.
+* [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the case study.
+* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to the case study.
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to the case study.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Region to categorise the case study.
+* [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Audiences related to the case study.
+* [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations) : Legislation related to the case study.
+* [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to the case study.
+* [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs) :  Programs related to the case study.
+* [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With) : Project, Function, Report, Report Content or Resource associated with the case study.
 * [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
+* [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
+: Meta tags information for the page.
 
 ### View modes
 
@@ -79,23 +81,5 @@ The "Case Study" content type has a [URL pattern](https://github.com/envris/Whit
 
 Package: Case Study
 
-Field Types:
-* Title : Default Drupal title field for content type.
-* Components : field_components, Entity reference revisions | Paragraphs
-* Summary : field_summary, Text (formatted, long)
-* Description : field_description, Text (plain, long), required
-* Updated date : field_updated_date, Date | Date & time
-* Published date : field_published_date, Date | Date & time
-* CTA : field_cta, Text (plain)
-* Thumbnail : Entity Reference | Media: Image
-* Search Exclude : field_search_exclude, Boolean, default: false
-* Status : field_status, Entity Reference | Taxonomy | Status, limit 1
-* Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
-* Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
-* Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
-* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
-* Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
-* Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
-* Associated with : field_associated_with, Entity Reference | Node | Project, Function, Report, Report Content, Resource
-* Temporal Range: Date Range | Date only
+### Fields
+As listed above
