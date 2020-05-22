@@ -17,15 +17,17 @@ The "Article" content type has the following fields:
 * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs/components for the main content of the page.
 * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
 * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
-* Attachments : Document attachments for the submission.
-* Submitted by : Submitter name.
-* Consultation : Consultation related to the submission.
-* Themes : Theme to categorise the submission.
-* Tags : Tag to categorise the submission.
-* Regions: Region to categorise the submission.
-* Stakeholder types : Stakeholder type (audience) to categorise the submission.
-* Programs :  Program to categorise the submission.
-* Meta Tags: Meta tags information for this submission page.
+* [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments): Document attachments for the submission.
+* [Submitted by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Submitted-by) : Submitter name (required).
+* [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation): Consultation related to the submission.
+* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes): Theme to categorise the submission.
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags): Tag to categorise the submission.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions): Region to categorise the submission.
+* [Stakeholder types](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Stakeholder type (audience) to categorise the submission.
+* [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags): Meta tags information for this submission page.
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
+: Exclude the page from search results (default: on).
+* [Submission ID](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Submission-ID): Alpha numeric code for the submission
 
 ### View modes
 
@@ -64,20 +66,6 @@ The "Consultation" content type has a [URL pattern](https://github.com/envris/Wh
 
 Package: Consultation
 
-Field Types:
-* Title : Default Drupal title field for content type.
-* Components : field_components, Entity reference revisions | Paragraphs
-* CTA : field_cta, Text (plain)
-* Description : field_description, Text (plain, long), required
-* Updated date : field_updated_date, Date | Date & time
-* Published date : field_published_date, Date | Date & time
-* Attachments : field_attachments, Entity Reference | Media | Document, unlimited
-* Submitted by : field_submitted_by, Text (plain), required
-* Consultation : field_consultation, Entity Reference | Taxonomy | Consultation, limit 1
-* Themes : field_theme, Entity Reference | Taxonomy | Theme, unlimited
-* Tags : field_tag, Entity Reference | Taxonomy | Tag, unlimited
-* Regions: field_region, Entity Reference | Taxonomy | Region, unlimited
-* Stakeholder types : field_stakeholder_type, Entity Reference | Audience | Theme, unlimited
-* Programs :  field_program, Entity Reference | Taxonomy | Program, unlimited
-* Meta Tags: field_meta_tags, Meta tags
+### Fields
+As listed above
 
