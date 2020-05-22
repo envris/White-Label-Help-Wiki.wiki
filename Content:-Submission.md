@@ -20,10 +20,10 @@ The "Article" content type has the following fields:
 * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments): Document attachments for the submission.
 * [Submitted by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Submitted-by) : Submitter name (required).
 * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation): Consultation related to the submission.
-* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes): Theme to categorise the submission.
-* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags): Tag to categorise the submission.
-* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions): Region to categorise the submission.
-* [Stakeholder types](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Stakeholder type (audience) to categorise the submission.
+* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes): Themes related to the submission.
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags): Tags related to the submission.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions): Regions related to the submission.
+* [Stakeholder types](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Stakeholder type (audiences) related to the submission.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags): Meta tags information for this submission page.
 * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
 : Exclude the page from search results (default: on).
