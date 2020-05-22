@@ -35,7 +35,7 @@ The "Report" content type has the following fields:
 : Media related to the page.
 * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
 : Copyright information.
-* [ISBN (Document ID)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---ISBN)
+* [Document ID](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---ISBN)
 : The document ID.
 * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components)
 : A set of paragraphs/components for the main content of the page.
@@ -59,6 +59,11 @@ The "Report" content type has the following fields:
 : The type of resource to categorise the page.
 * [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Authors)
 : Authors of the page.
+* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to this report.
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to this report.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Regions related to this report.
+* [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Audiences related to this report.
+* [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to this report.
 
 ### View modes
 
@@ -70,6 +75,7 @@ The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Components
+  * Report content listing
 * Sidebar Right
   * Book Navigation
   * Sidebar Components
@@ -81,9 +87,14 @@ The Full Content - White Label Sidebar Right is configured as follow:
   * Last updated
   * Status
   * Superseded by
+  * Involved parties
+  * Themes
   * Relevant programs
   * Time period
+  * Regions
   * Relevant legislation
+  * Audience
+  * Tagged with
   * Associated with
 
 #### Others
