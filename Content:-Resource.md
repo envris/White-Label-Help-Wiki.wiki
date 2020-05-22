@@ -34,6 +34,12 @@ The "Resource" content type has the following fields:
 * Consultations : Consultations related to the resource.
 * Associated with : Other content associated with the resource.
 * Resource type: Type of resource (E.g. Fact sheet, FAQ)
+* [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Authors)
+: Authors of the page.
+* [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
+: Meta tags information for the page.
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
+: Exclude the page from search results.
 
 ### View modes
 
