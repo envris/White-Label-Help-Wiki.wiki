@@ -21,7 +21,7 @@ The "Case Study" content type has the following fields:
 * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the case study.
 * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to the case study.
 * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to the case study.
-* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Region to categorise the case study.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Region related to the case study.
 * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Audiences related to the case study.
 * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations) : Legislation related to the case study.
 * [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to the case study.
