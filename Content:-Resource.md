@@ -9,32 +9,32 @@ Content type **Resource** or publication is information or attachments relating 
 Content editors and site admins can add the resource from "Content > Add content > Resource" (/node/add/resource).
 
 The "Resource" content type has the following fields:
-* Title : Title of the resource.
-* Components : A set of paragraphs for the main content of the resource page.
-* CTA : The “Read More” link text when displayed in a list.
-* Description : Short description about the resource.
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the resource.
+* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs for the main content of the resource page.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the resource.
 * [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
-* Updated date : Last updated date of the resource.
-* Published date : Published date of the resource.
-* Status : Status of the resource.
-* Superseded by : Superseded by other resource.
-* Attachments : Document attachments for the resource.
-* Summary: Summary content of the resource.
-* External resource link: Link to external resource.
-* Thumbnail : The thumbnail image when displayed in a list.
-* Themes : Theme to categorise the resource.
-* Tags : Tag to categorise the resource.
-* Regions : Region to categorise the resource.
-* Audiences : Audience to categorise the resource.
-* Legislation : Legislation to categorise the resource.
-* Relevant Parties : Party to categorise the resource.
-* Programs :  Program to categorise the resource.
-* Consultations : Consultations related to the resource.
-* Associated with : Other content associated with the resource.
-* Resource type: Type of resource (E.g. Fact sheet, FAQ)
-* [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Authors)
+* [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the resource.
+* [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the resource.
+* [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the resource.
+* [Superseded by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by) : Superseded by other resource.
+* [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments) : Document attachments for the resource.
+* [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the resource.
+* [External resource link](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---External-link): Link to external resource.
+* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
+* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to the resource.
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to the resource.
+* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Regions related to the resource.
+* [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences): Audiences related to the resource.
+* [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations): Legislation related to the resource.
+* [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to the resource.
+* [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs):  Programs related to the resource.
+* [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations): Consultations related to the resource.
+* [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With) : Other content (Project, Function, Report, Report Content, Resource, Case Study) associated with the resource.
+* [Resource type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type): Type of resource (E.g. Fact sheet, FAQ)
+* [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Author)
 : Authors of the page.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
 : Meta tags information for the page.
@@ -91,29 +91,7 @@ The "Resource" content type has a [URL pattern](https://github.com/envris/White-
 
 Package: Resource
 
-Field Types:
-* Title : Default Drupal title field for content type.
-* Components : field_components, Entity reference revisions | Paragraphs
-* CTA : field_cta, Text (plain)
-* Description : field_description, Text (plain, long), required
-* Temporal Range: Date Range | Date only
-* Updated date : field_updated_date, Date | Date & time
-* Published date : field_published_date, Date | Date & time
-* Status : field_status, Entity Reference | Taxonomy | Status, limit 1
-* Superseded by : Entity Reference | Node: Resource
-* Attachments : field_attachments, Entity Reference | Media | Document, unlimited
-* Summary : field_summary, Text (formatted, long)
-* External resource link: field_external_resource_link, Link
-* Thumbnail : Entity Reference | Media: Image
-* Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
-* Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
-* Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
-* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
-* Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
-* Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
-* Consultations : field_consultations, Entity Reference | Taxonomy | Consultation, unlimited
-* Associated with : field_associated_with, Entity Reference | Node | [Project, Function, Report, Report Content, Resource, Case Study]
-* Status : field_resource_type, Entity Reference | Taxonomy | Resource type, limit 1
+### Fields
+As listed above
 
 
