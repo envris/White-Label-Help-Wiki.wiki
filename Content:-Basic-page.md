@@ -32,6 +32,10 @@ The "Basic page" content type has the following fields:
 : Superseded by other content.
 * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components)
 : A set of paragraphs/components on the sidebar of the page.
+* [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
+: Meta tags information for the page.
+* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
+: Exclude the page from search results.
 
 ### View modes
 
