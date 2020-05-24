@@ -114,11 +114,12 @@
   * Media
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
-    * [CSV File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-File)
-    * [CSV URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-URL)
-    * [JSON File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-File)
-    * [JSON URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-URL)
-    * [CKAN URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CKAN-URL)
+    * [Data source](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Data-source)
+      * [CSV File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-File)
+      * [CSV URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CSV-URL)
+      * [JSON File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-File)
+      * [JSON URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-URL)
+      * [CKAN URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CKAN-URL)
   * Taxonomy
     * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components)
     * [Consultation period](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Consultation-period)
