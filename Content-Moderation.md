@@ -21,7 +21,7 @@ The editorial workflow defines the states that content can be in. The set of sta
 
 Content can transition to Published from any of the previous states. User roles determine which users can use each of the transitions. The roles available are:
 
-* Content Author - Can create new content and send it for review.
-* Content Approver - Can review content and send back to draft, publish or archive it. 
+* Content Author - Can create new content as draft, send it for review and archive content.
+* Content Approver - Can use all transitions.
 * Site Editor - Can use all transitions
 * Administrator - Can use all transitions
