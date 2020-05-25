@@ -112,7 +112,7 @@
     * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More)
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title)
   * Media
-    * [Accessible description/Transcript](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
+    * [Accessible description/ Transcript](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
     * [Aspect ratio](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Aspect-ratio)
     * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
     * [Data source](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Data-source)
