@@ -1,6 +1,6 @@
 ## Brief description
 
-The "Remote Video" media type is a reusable library of videos for the White Label site.
+The "Remote Video" media type is for adding YouTube videos to the site.
 
 ***
 
@@ -14,4 +14,8 @@ Further customisation of the "Remote Video" media type can be done via "/admin/s
 
 ## Technical description
 
-Technical details to be added soon.
+The "Remote Video" media type has the following fields:
+
+* [Video URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Video-URL)
+* [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
+* [Transcript](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
