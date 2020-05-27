@@ -16,5 +16,5 @@ Further customisation of the "Video" media type can be done via "/admin/structur
 
 The "Video" media type has the following fields:
 
-*[Video file](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Video-file)
-*[Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Tags)
+* [Video file](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Video-file)
+* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Tags)
