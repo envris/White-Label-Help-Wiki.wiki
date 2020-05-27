@@ -1,15 +1,17 @@
 ## Brief description
 
-The Basic Text component.
+A component that displays some text.
 
 ***
 
 ## Detailed description
 
-To be added soon.
+The Basic Text component is a simple component that display some text, usually on the sidebar.
 
 ***
 
 ## Technical description
 
-To be added soon.
+### Fields
+
+* [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body)
