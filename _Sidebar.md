@@ -118,6 +118,7 @@
     * [Label](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Label)
     * [Links](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Links)
     * [Map bounds](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Map-bounds)
+    * [Nodes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Nodes)
     * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More)
     * [Show Close All](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Show-Close-All)
     * [Show Open All](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Show-Open-All)
