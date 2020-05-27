@@ -1,6 +1,6 @@
 ## Brief description
 
-The "Audio" media type is a reusable library of audio recordings for the White Label site.
+The "Audio" media type is for adding audio recordings to the site.
 
 ***
 
@@ -14,4 +14,8 @@ Further customisation of the "Audio" media type can be done via "/admin/structur
 
 ## Technical description
 
-Technical details to be added soon.
+The "Audio" media type has the following fields:
+
+* [Audio file](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Audio-file)
+* [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
+* [Transcript](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
