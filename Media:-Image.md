@@ -1,6 +1,6 @@
 ## Brief description
 
-The "Image" media type is a reusable library of images for the White Label site.
+The "Image" media type is for adding reusable images to the site.
 
 ***
 
