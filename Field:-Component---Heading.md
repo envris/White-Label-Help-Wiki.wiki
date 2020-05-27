@@ -6,7 +6,7 @@ The heading of the component.
 
 ## Detailed description
 
-To be updated.
+The heading component is usually displayed as a header on the content.
 
 ***
 
