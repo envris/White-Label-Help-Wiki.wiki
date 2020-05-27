@@ -1,15 +1,20 @@
 ## Brief description
 
-An event for the Timeline component.
+A component that displays an event in a timeline.
 
 ***
 
 ## Detailed description
 
-To be added soon.
+The Timeline Event component is displayed as an event in a timeline.
 
 ***
 
 ## Technical description
 
-To be added soon.
+### Fields
+
+* [Label](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Label)
+* [Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Date)
+* [State](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---State)
+* [Details](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Details)
