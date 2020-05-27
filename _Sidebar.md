@@ -123,6 +123,7 @@
       * [JSON File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-File)
       * [JSON URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---JSON-URL)
       * [CKAN URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---CKAN-URL)
+    * [File](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---File)
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
     * [Image type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image-type)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
