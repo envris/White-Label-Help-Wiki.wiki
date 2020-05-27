@@ -116,6 +116,9 @@
     * [Item Url](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Url)
     * [Map bounds](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Map-bounds)
     * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More)
+    * [Show Close All](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Show-Close-All)
+    * [Show Open All](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Show-Open-All)
+    * [Show Toggle All](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Show-Toggle-All)
     * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title)
   * Media
     * [Accessible description/ Transcript](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
