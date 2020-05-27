@@ -18,7 +18,7 @@ On the Timeline Event component, the following options are available:
 
 ## Technical description
 
-The "Title" field properties:
+The "State" field properties:
 
 * Machine name: field_state
 * Field type: List (text)
