@@ -126,7 +126,9 @@
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
     * [Image type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image-type)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
+    * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Tags)
     * [URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---URL)
+    * [Video file](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Video-file)
     * [Video URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Video-URL)
   * Taxonomy
     * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Components)
