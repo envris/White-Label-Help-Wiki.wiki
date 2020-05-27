@@ -52,6 +52,7 @@
   * [Media](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Media)
   * [Node Reference](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Node-Reference)
   * [Quicklink Dropdown](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Quicklink-Dropdown)
+  * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Sidebar-Components)
   * [Timeline](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline)
   * [Timeline Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event)
   * [Webform](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Webform)
