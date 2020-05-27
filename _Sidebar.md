@@ -104,6 +104,7 @@
     * [Accordion Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Accordion-Body)
     * [Accordion Speed](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Accordion-Speed)
     * [Accordion Orientation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Accordion-Orientation)
+    * [Accordions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Accordions)
     * [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body)
     * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Caption)
     * [Geo json URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-json-URL)
