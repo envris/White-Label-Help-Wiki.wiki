@@ -16,4 +16,9 @@ Further customisation of the "Image" media type can be done via "/admin/structur
 
 ## Technical description
 
-Technical details to be added soon.
+The "Image" media type has the following fields:
+
+* [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image)
+* [Image type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image-type)
+* [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
+
