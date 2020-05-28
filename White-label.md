@@ -25,6 +25,9 @@ npm run build  // build the styles + js ready for production
 
 For more detailed info, please see the README file in the theme.
 
+### Storybook Integration
+See the [Storybook Documentation](https://github.com/envris/White-Label-Help-Wiki/wiki/Storybook)
+
 ### Customisations
 
 * In white_label_preprocess_block, we alter the block entity field which display the content field on the sidebar of full content page (white label sidebar right layout). The field label value is being replaced by the block title.
