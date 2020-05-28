@@ -2,6 +2,7 @@
 * **Themes**
   * [White label](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label)
   * [White label admin](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label-admin-theme)
+  * [Storybook](https://github.com/envris/White-Label-Help-Wiki/wiki/Storybook)
 * **Block types**
   * [Component](https://github.com/envris/White-Label-Help-Wiki/wiki/Custom-Block:-Component)
 * **Content types**
