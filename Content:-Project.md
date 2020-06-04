@@ -9,29 +9,41 @@ Content type **Project** for activities and projects that form part of Programs 
 Content editors and site admins can add the project from "Content > Add content > Project" (/node/add/project).
 
 The "Project" content type has the following fields:
-* Title : Title of the project.
-* Components : A set of paragraphs for the main content of the project page.
-* Summary: Summary content of the project.
-* Description : Short description about the project.
-* Updated date : Last updated date of the project.
-* Published date : Published date of the project.
-* Superseded by : Superseded by other project.
-* CTA : The “Read More” link text when displayed in a list.
-* Thumbnail : The thumbnail image when displayed in a list.
-* Search Exclude : Exclude this project from search results.
-* Status : Status of the project.
-* Themes : Theme to categorise the project.
-* Tags : Tag to categorise the project.
-* Regions : Region to categorise the project.
-* Audiences : Audience to categorise the project.
-* Legislation : Legislation to categorise the project.
-* Relevant Parties : Party to categorise the project.
-* Programs :  Program to categorise the project.
-* Associated with : Functions associated with the project.
-* Meta Tags : Meta tags information for this project page.
-* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
+* Key information
+  * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the project.
+  * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the project.
+  * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the project.
+  * [Project ID](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Project-ID): This will not be shown publicly.
+  * [Project Dates](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Project-dates): Start and end dates of the project.
+  * [Financial year approved](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Financial-year-approved): The financial year the project was approved.
+  * [Funding](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Funding): Amount of funding for this project.
+  * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
+  * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* Content
+  * [Impact statement](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Impact-statement): Short statement about the impact of the project.
+  * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of components for the main content of the project page.
+  * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components): A set of components for the sidebar of the project page.
+* Classification
+  * [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
+  * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Theme to categorise the project.
+  * [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs) :  Program to categorise the project.
+  * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations) : Legislation to categorise the project.
+  * [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Region to categorise the project.
+  * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences) : Audience to categorise the project.
+  * [Lead organisation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Lead-Organisation): Lead organisation for this project.
+  * [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Party to categorise the project.
+  * [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With) : Functions associated with the project.
+  * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tag to categorise the project.
+* Publication information
+  * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the project.
+  * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the project.
+  * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the project.
+  * [Superseded by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by) : Superseded by other project.
+* [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags) : Meta tags information for this project page.
+* Advanced Presentation Settings
+  * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude) : Exclude this project from search results.
 
 ### View modes
 
@@ -81,26 +93,5 @@ The "Project" content type has a [URL pattern](https://github.com/envris/White-L
 
 Package: Project
 
-Field Types:
-* Title : Default Drupal title field for content type.
-* Components : field_components, Entity reference revisions | Paragraphs
-* Summary : field_summary, Text (formatted, long)
-* Description : field_description, Text (plain, long), required
-* Updated date : field_updated_date, Date | Date & time
-* Published date : field_published_date, Date | Date & time
-* Superseded by : Entity Reference | Node: Project
-* CTA : field_cta, Text (plain)
-* Thumbnail : Entity Reference | Media: Image
-* Search Exclude : field_search_exclude, Boolean, default: false
-* Status : field_status, Entity Reference | Taxonomy | Status, limit 1
-* Themes : field_themes, Entity Reference | Taxonomy | Theme, unlimited
-* Tags : field_tags, Entity Reference | Taxonomy | Tag, unlimited
-* Regions : field_regions, Entity Reference | Taxonomy | Region, unlimited
-* Audiences : field_audiences, Entity Reference | Taxonomy | Audience, unlimited
-* Legislation :  field_legislations, Entity Reference | Taxonomy | Legislation, unlimited
-* Relevant Parties :  field_parties, Entity Reference | Taxonomy | Party, unlimited
-* Programs :  field_programs, Entity Reference | Taxonomy | Program, unlimited
-* Associated with : field_associated_with, Entity Reference | Node | Function
-* Meta Tags : field_meta_tags, Meta tags
-* Temporal Range: Date Range | Date only
-
+### Fields
+As listed above
