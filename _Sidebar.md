@@ -113,6 +113,7 @@
     * [Accordions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Accordions)
     * [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body)
     * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Caption)
+    * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-CTA)
     * [Date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Date)
     * [Details](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Details)
     * [Geo json URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-json-URL)
