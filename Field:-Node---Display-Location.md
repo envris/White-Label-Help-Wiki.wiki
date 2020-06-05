@@ -1,12 +1,16 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
+This location will display on maps that include this content.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here.
+This field can capture both point and polygon location information, to support use for different purposes.
+
+Point coordinate can be added in the "Lat Long" field. E.g. -87.653274 41.936172
+
+Polygon data can be added in the "Polygon" field.
 
 ***
 
