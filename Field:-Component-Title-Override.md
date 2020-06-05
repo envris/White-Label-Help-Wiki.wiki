@@ -1,9 +1,20 @@
 ## Brief description
 
-Used to override the title in a hero banner. 
+Used to override the title of the component. 
 
 ***
 
 ## Detailed description
 
-Hero banners are displayed on every page. By default, they will use the node/taxonomy terms title as the hero banner title. Use this field to override what is displayed.
+The _Title Override_ field is being used on: 
+* [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Banner-Override): to override the default title of the hero banner.
+
+***
+
+## Technical description
+
+The "Title Override" field properties:
+
+* Machine name: field_title_override
+* Field type: Text | Plain
+* Limit: 1
