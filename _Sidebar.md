@@ -46,7 +46,7 @@
   * [Carousel Item](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel-Item)
   * [Content](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content)
   * [Content Block](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Content-Block)
-  * [Image banner](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Image-banner)
+  * [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Banner-Override)
   * [Item](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item)
   * [Item List](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item-List)
   * [Leaflet Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Leaflet-Map)
