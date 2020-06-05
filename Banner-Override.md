@@ -1,21 +1,22 @@
 ## Brief description
 
-Your brief, non-technical description for content editor & site admins go here. 1-3 sentences.
-
-It might be helpful to refer to the "Help prompt" field in the spec spreadsheet to inform what's included here. 
+Use this field to override a pages default hero banner content. 
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. This should include:
+The following fields are provided to override various aspects of a pages hero banner:
 
-- List of any fields (if relevant), linked through to the wiki page
+* [Title Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-Title-Override): Used to override the main title of the hero banner (Default is the page title)
+* [Blurb](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-Blurb): Used to add additional information to the hero banner
+* [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-Image): A media field to reference an uploaded image.
+* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-CTA): Provides a Call to action link within the banner.
+* [Colour Scheme](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component-Colour-Scheme): Alters the colour scheme of the hero banner
+  * Options are Light or Dark
 
 ***
 
 ## Technical description
 
-Your detailed technical description goes here. This is for other devs. It may include code snippets etc. 
-
-This does not have to include technical descriptions for any fields listed in the detailed description above. This should include any relevant technical details if this entity/field is doing anything different/special using any of those fields. 
+The hero Banner override paragraph is never directly rendered anywhere on the site. It is used as a configuration which is loaded from the entity on each page. The values are then applied to the `white_label_hero_banner` theme which overrides the **Page title** block
