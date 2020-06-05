@@ -7,7 +7,9 @@ The image media reference field.
 ## Detailed description
 
 Reference an existing image media item within drupal.
-This field is used on the **Banner Override** component.
+
+The _Image_ field is being used on: 
+* [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Banner-Override): to reference an image to display on the hero banner.
 
 ***
 
