@@ -40,7 +40,6 @@
 * **Components (Paragraphs)**
   * [Accordion](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion)
   * [Accordion Group](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion-Group)
-  * [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Banner-Override)
   * [Basic Text](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Basic-Text)
   * [Buttons](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Buttons)
   * [Carousel](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel)
@@ -182,6 +181,7 @@
     * [Search Result](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Search-Result)
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Icon)
 * **Other**
+  * [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Banner-Override)
   * [Content Moderation](https://github.com/envris/White-Label-Help-Wiki/wiki/Content-Moderation)
   * [Roles and permissions](https://github.com/envris/White-Label-Help-Wiki/wiki/Roles-and-permissions)
   * [URL Aliases](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases)
