@@ -4,6 +4,7 @@
   * [White label admin](https://github.com/envris/White-Label-Help-Wiki/wiki/White-label-admin-theme)
   * [Storybook](https://github.com/envris/White-Label-Help-Wiki/wiki/Storybook)
 * **Block types**
+  * [Banner Override](https://github.com/envris/White-Label-Help-Wiki/wiki/Custom-Block:-Banner-Override)
   * [Component](https://github.com/envris/White-Label-Help-Wiki/wiki/Custom-Block:-Component)
 * **Content types**
   * [Article](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Article)
