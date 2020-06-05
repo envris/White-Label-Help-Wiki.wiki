@@ -9,36 +9,46 @@ Content type **Resource** or publication is information or attachments relating 
 Content editors and site admins can add the resource from "Content > Add content > Resource" (/node/add/resource).
 
 The "Resource" content type has the following fields:
-* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the resource.
-* [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of paragraphs for the main content of the resource page.
-* [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
-* [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the resource.
-* [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
+* Key Information
+  * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the resource.
+  * [Resource type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type): Type of resource (E.g. Fact sheet, FAQ)
+  * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the resource.
+  * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the resource.
+  * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
+  * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+* Content
+  * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of components for the main content of the resource page.
+  * [External resource link](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---External-link): Link to external resource.
+  * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments) : Document attachments for the resource.
+  * [Sidebar Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Sidebar-Components): A set of components for the sidebar of the project page.
+* Classification
+  * [Temporal Range](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Temporal-range): Time period that this content relates to
     * Start Date
     * End Date
-* [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the resource.
-* [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the resource.
-* [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the resource.
-* [Superseded by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by) : Superseded by other resource.
-* [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments) : Document attachments for the resource.
-* [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the resource.
-* [External resource link](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---External-link): Link to external resource.
-* [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
-* [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to the resource.
-* [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to the resource.
-* [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Regions related to the resource.
-* [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences): Audiences related to the resource.
-* [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations): Legislation related to the resource.
-* [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to the resource.
-* [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs):  Programs related to the resource.
-* [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations): Consultations related to the resource.
-* [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With) : Other content (Project, Function, Report, Report Content, Resource, Case Study) associated with the resource.
-* [Resource type](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Resource-Type): Type of resource (E.g. Fact sheet, FAQ)
-* [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Author)
+  * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes) : Themes related to the resource.
+  * [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs):  Programs related to the resource.
+  * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislations): Legislation related to the resource.
+  * [Regions](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Regions) : Regions related to the resource.
+  * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences): Audiences related to the resource.
+  * [Relevant Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Parties) : Parties related to the resource.
+  * [Associated With](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Associated-With) : Other content (Project, Function, Report, Report Content, Resource, Case Study) associated with the resource.
+  * [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations): Consultations related to the resource.
+  * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags) : Tags related to the resource.
+* Publication Information
+  * [Authors (Party)](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Author)
 : Authors of the page.
+  * [Document ID](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Document-ID): Formal identifier of a document.
+  * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
+: Copyright information.
+  * [Citation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Citation): Recommended citation for this resource.
+  * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the resource.
+  * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the resource.
+  * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) : Status of the resource.
+  * [Superseded by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Superseded-by) : Superseded by other resource.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags)
 : Meta tags information for the page.
-* [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
+* Advanced Presentation Settings
+  * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude)
 : Exclude the page from search results.
 
 ### View modes
