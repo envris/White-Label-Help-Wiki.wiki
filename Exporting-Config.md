@@ -28,11 +28,18 @@ If there are differences between the settings stored in the code, and settings s
 
 ### Config ignore
 
-The "Config ignore" settings are a list of configuration values that will not have any changes applied to them by the deployment process. Because they are stored as settings themselves, any changes to the config ignore settings have to be made by changes in the code and committed to the repository. The file containing these settings is "config/default/config_ignore.settings.yml". Some standard settings are usually listed to be ignored in this settings file, e.g. "All webforms". This allows users with the required permissions to create and use webforms on the site without losing their changes on each deployment.
+The "Config ignore" settings are a list of configuration values that will not have any changes applied to them by the deployment process. Because they are stored as settings themselves, any changes to the config ignore settings have to be made by changes in the code and committed to the repository. The file containing these settings is "config/default/config_ignore.settings.yml". 
 
-### Deployments
+#### Example config ignore
+<pre>
+ignored_config_entities:
+  - 'webform.webform.*'
+  - 'webform.webform_options.*'
+_core:
+  default_config_hash: [unique hash]
+</pre>
 
-Whenever a change is committed to the repository, 
+Some standard settings are usually listed to be ignored in this settings file, e.g. "All webforms". This allows users with the required permissions to create and use webforms on the site without losing their changes on each deployment.
 
 ### Making config changes
 The configuration files are stored in repository in the folder: /config/default/
@@ -47,15 +54,16 @@ Once you have a development environment available, you can make changes to the c
 
 The process is:
 * Make changes directly in the website by logging in as a user with the required permissions.
-* Use the command "ahoy drush cex" to export the configuration directly to the configuration files under "config/default".
-* Commit those changes to the repository: "git add config/; git commit"
-* Push those change back to the repository: "git push origin <branch name>"
+* Use the command "`ahoy drush cex`" to export the configuration directly to the configuration files under "config/default".
+* Commit those changes to the repository: "`git add config/; git commit`"
+* Review those changes and make sure they only include the intended settings: "`git show`"
+* Push those change back to the repository: "`git push origin <branch name>`"
 
 ### Refresh the database
-Sometimes it is useful to be able to download the latest version of the website database before making changes to the configuration. There is a command available for this which is: "ahoy refresh-db"
+Sometimes it is useful to be able to download the latest version of the website database before making changes to the configuration. There is a command available for this which is: "`ahoy refresh-db`"
 
 ### Importing config changes
-If you have configuration changes in your database and you want the database to match the settings stored in the config directory, you can run "ahoy cim" which will import all settings from the config files in the code to your current database. This action is performed automatically on the website every time a change is made to the code. 
+If you have configuration changes in your database and you want the database to match the settings stored in the config directory, you can run "`ahoy cim`" which will import all settings from the config files in the code to your current database. This action is performed automatically on the website every time a change is made to the code. 
 
 
 
