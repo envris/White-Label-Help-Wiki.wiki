@@ -1,12 +1,12 @@
 ## Brief description
 
-Superseded by other content.
+Link this content to any content that directly supersedes it.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+Type the title of the content in the text field, it will find and suggest the list of content that match that title. Choose one from the available list.
 
 ***
 
