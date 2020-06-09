@@ -1,12 +1,12 @@
 ## Brief description
 
-Status of the page.
+Indicate the status of this content.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+Type the status name in the text field and choose one from the available status list.
 
 ***
 
