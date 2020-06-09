@@ -1,18 +1,3 @@
-## Brief description
+The **Status** field for taxonomy is the same as the one for the Node.
 
-Indicate the status of this content.
-
-***
-
-## Detailed description
-
-Type the status name in the text field and choose one from the available status list.
-
-***
-
-## Technical description
-
-The "Status" field properties:
-* Machine name : field_status
-* Field type : Entity Reference | Taxonomy | Status
-* Limit: 1
+Refer to Node [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status) field.
