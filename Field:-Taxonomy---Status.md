@@ -1,1 +1,1 @@
-Placeholder, similar with https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Status
+Placeholder, similar with https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Status
