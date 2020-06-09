@@ -1,12 +1,14 @@
 ## Brief description
 
-Last updated date of the page.
+Last updated date of the content.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+Update this date if a meaningful change has been made to the content. Fixing spelling errors or other small corrections should not be considered a meaningful update.
+
+Enter the date and time. You can click the arrow down icon at the end of the date field to use a date picker to select the date.
 
 ***
 
