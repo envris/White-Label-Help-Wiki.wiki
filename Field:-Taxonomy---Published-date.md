@@ -1,1 +1,17 @@
-Placeholder similar with https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date
+## Brief description
+
+The date this content was published on the website.
+
+***
+
+## Detailed description
+
+Enter the date and time when the content is published. You can click the arrow down icon at the end of the date field to use a date picker to select the date.
+
+***
+
+## Technical description
+
+The "Published date" field properties:
+* Machine name : field_published_date
+* Field type : Date | Date & time
