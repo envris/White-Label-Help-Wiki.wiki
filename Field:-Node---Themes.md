@@ -1,12 +1,12 @@
 ## Brief description
 
-Theme to categorise the page.
+Themes that are relevant to this content. 
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+Type the name of the theme in the text field and choose from one of the available themes.
 
 ***
 
