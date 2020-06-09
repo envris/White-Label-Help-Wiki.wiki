@@ -170,7 +170,13 @@
     * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Icon)
     * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Image)
     * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Name)
+    * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Published-date)
     * [Search-Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Search-Exclude)
+    * [Status](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Status)
+    * [Superseded by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Superseded-by)
+    * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Themes)
+    * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Thumbnail)
+    * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---Updated-date)
     * [URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Taxonomy---URL)
   * Block
     * [Path](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Block-Path)
