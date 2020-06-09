@@ -1,12 +1,12 @@
 ## Brief description
 
-Published date of the page.
+The date this content was published on the website.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+This will default to the date the content was created, but can be overwritten as required.
 
 ***
 
