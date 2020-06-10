@@ -1,6 +1,6 @@
 ## Brief description
 
-The video URL of the Media.
+The URL of the video.
 
 ***
 
