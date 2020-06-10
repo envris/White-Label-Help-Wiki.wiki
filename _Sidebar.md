@@ -25,7 +25,6 @@
   * [Iframe](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Iframe)
   * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Image)
   * [Remote Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Remote-Video)
-  * [Video](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Video)
 * **Taxonomies**
   * [Region](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Region)
   * [Audience](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Audience)
