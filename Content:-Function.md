@@ -28,7 +28,6 @@ The "Function" content type has the following fields:
 * [Legislation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Legislation) : Legislation to categorise the function.
 * [Parties](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Relevant-Parties) : Party to categorise the function.
 * [Programs](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Programs) :  Program to categorise the function.
-* [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations) : Consultations related to the function.
 * [Meta Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Meta-Tags) : Meta tags information for this function page.
 
 ### View modes
