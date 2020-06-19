@@ -53,14 +53,15 @@ Making any changes to the code will require a local development installation of 
 Once you have a development environment available, you can make changes to the code and commit the result to the repository. 
 
 The process is:
+* Update the code to the latest version of the website using git: "`git checkout -b <branch name>; git fetch origin master; git reset --hard FETCH_HEAD`"
+* Update the database to the latest version. There is a command available for this which is: "`ahoy refresh-db`"
 * Make changes directly in the website by logging in as a user with the required permissions.
 * Use the command "`ahoy drush cex`" to export the configuration directly to the configuration files under "config/default".
 * Commit those changes to the repository: "`git add config/; git commit`"
 * Review those changes and make sure they only include the intended settings: "`git show`"
 * Push those change back to the repository: "`git push origin <branch name>`"
-
-### Refresh the database
-Sometimes it is useful to be able to download the latest version of the website database before making changes to the configuration. There is a command available for this which is: "`ahoy refresh-db`"
+* You will now be able to create a merge request to merge the changes from the feature branch to the deployment branch (master)
+* When the change is merged to the master branch, a deployment will be triggered to update the website with the changes.
 
 ### Importing config changes
 If you have configuration changes in your database and you want the database to match the settings stored in the config directory, you can run "`ahoy cim`" which will import all settings from the config files in the code to your current database. This action is performed automatically on the website every time a change is made to the code. 
