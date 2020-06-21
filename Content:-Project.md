@@ -45,6 +45,8 @@ The "Project" content type has the following fields:
 * Advanced Presentation Settings
   * [Search Exclude](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Search-Exclude) : Exclude this project from search results.
 
+The project page will also have a “Resources” listing under the components in the main content area. It will automatically list resources that have a relationship with this project. The resources will be displayed in [Teaser](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser) view mode with pagination at the bottom (12 per page).
+
 ### View modes
 
 The "Project" content type has the following view modes configured:
