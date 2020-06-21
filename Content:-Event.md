@@ -18,6 +18,7 @@ The "Event" content type has the following fields:
 : The thumbnail image when displayed in a list.
 * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA)
 : The “Read More” link text when displayed in a list.
+* [Display Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Display-Location): This location will be displayed on the sidebar as a map and being used on [display location feeds](https://github.com/envris/White-Label-Help-Wiki/wiki/Display-Location-Feeds).
 * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components)
 : A set of paragraphs/components for the main content of the page.
 * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date)
