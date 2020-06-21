@@ -1,12 +1,12 @@
 ## Brief description
 
-Copyright information.
+Details of any relevant copyright.
 
 ***
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+This field is a free text area field. The copyright information will be displayed on the sidebar of the content page.
 
 ***
 
