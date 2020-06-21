@@ -19,6 +19,7 @@ The "Project" content type has the following fields:
   * [Funding](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Funding): Amount of funding for this project.
   * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
   * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+  * [Display Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Display-Location): This location will be displayed on the sidebar as a map and being used on [display location feeds](https://github.com/envris/White-Label-Help-Wiki/wiki/Display-Location-Feeds).
 * Content
   * [Impact statement](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Impact-statement): Short statement about the impact of the project.
   * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of components for the main content of the project page.
