@@ -6,7 +6,7 @@ Formal identifier of a document.
 
 ## Detailed description
 
-Your detailed (longer), non-technical description for content editor & site admins go here. 1-3 paragraphs.
+This field is a free text field. The document ID will be displayed on the sidebar of the content page.
 
 ***
 
