@@ -16,6 +16,7 @@ The "Resource" content type has the following fields:
   * [Summary](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Summary): Summary content of the resource.
   * [Thumbnail](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Thumbnail) : The thumbnail image when displayed in a list.
   * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA) : The “Read More” link text when displayed in a list.
+  * [Display Location](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Display-Location): This location will be displayed on the sidebar as a map and being used on display location feeds.
 * Content
   * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components) : A set of components for the main content of the resource page.
   * [External resource link](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---External-link): Link to external resource.
