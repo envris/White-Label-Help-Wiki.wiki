@@ -44,9 +44,11 @@ An example line for the "Sync mappings" is:
 
 `region|Site source|taxonomy_term--region|http://<hostname>/export/taxonomy/region?_format=json|username|password`
 
+Each mapping will configure the site to download all the terms for a vocabulary, and then create/update each term so that all the fields from the source site are set to the same values on the destination site.
+
 The second setting is the "Time to live". This is the number of seconds to wait between checking if the vocabulary has been updated on the source site. This should be set reasonably high to reduce the load on the website from importing content. For example 604800 would import updates once per week.
 
-There is a button available on the settings page for the "White Label Admin" theme to immediately check for any updates to imported content. This is good to test that the sync is working and will display the number of terms created/updated or deleted. 
+There is a button available on the settings page for the "White Label Admin" theme to immediately check for any updates to imported content. This is good to test that the sync is working and will display the number of terms created/updated. 
 
 ### Cron
 The cron task to import updated content is implemented as part of the White Label Admin theme. It will run while rendering the page for an authenticated user if the "Time to live" has expired for the imported content. 
