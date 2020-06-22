@@ -10,8 +10,8 @@ The Teaser view mode.
 
 The Teaser view mode has the following regions:
 
-* **Heading**
 * **Meta**
+* **Heading**
 * **Detail**
 
 ### Nodes
@@ -19,23 +19,23 @@ The Teaser view mode has the following regions:
 The Teaser view mode is configured on the following nodes:
 
 #### [Basic Page][basic-page-link], [Case Study][case-study-link], [Function][function-link], [Project][project-link], [Report Content][report-content-link], [Submission][submission-link]
-* **Heading**: [Title][title-link]
 * **Meta**: (Blank)
+* **Heading**: [Title][title-link]
 * **Detail**: [Description][description-link]
 
 #### [Article][article-link]
-* **Heading**: [Title][title-link]
 * **Meta**: [Published Date][published-date-link], [Article Type][article-type-link]
+* **Heading**: [Title][title-link]
 * **Detail**: [Description][description-link]
 
 #### [Event][event-link]
-* **Heading**: [Title][title-link]
 * **Meta**: [Event Start Date][start-date-link], [Location][location-link]
+* **Heading**: [Title][title-link]
 * **Detail**: [Description][description-link]
 
 #### [Report][report-link], [Resource][resource-link]
-* **Heading**: [Title][title-link]
 * **Meta**: [Resource Type][resource-type-link]
+* **Heading**: [Title][title-link]
 * **Detail**: [Description][description-link]
 
 ### Components
