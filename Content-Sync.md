@@ -16,7 +16,7 @@ All of the published terms in each vocabulary for the site are exported by a vie
 
 There is a custom view that will export every vocabulary on the site via the RestAPI module. The url for each vocabulary will be in the form:
 
-/export/taxonomy/<vocabulary id>?_format=json
+/export/taxonomy/[vocabulary id]?_format=json
 
 E.g.
 
