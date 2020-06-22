@@ -200,3 +200,4 @@
   * [Roles and permissions](https://github.com/envris/White-Label-Help-Wiki/wiki/Roles-and-permissions)
   * [URL Aliases](https://github.com/envris/White-Label-Help-Wiki/wiki/URL-Aliases)
   * [Export configuration](https://github.com/envris/White-Label-Help-Wiki/wiki/Exporting-Config)
+  * [Display Location Feeds](https://github.com/envris/White-Label-Help-Wiki/wiki/Display-Location-Feeds)
