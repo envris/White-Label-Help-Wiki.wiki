@@ -35,7 +35,7 @@ The first setting is the "Sync mappings". This contains a list of all the vocabu
 The fields are:
 * id - A unique id for the vocabulary on this site
 * site_name - The name of the site the vocabulary is imported from
-* target_bundle - The destination vocabulary for the content import (see example below for the expected format)
+* target_bundle - The destination vocabulary for the content import. This should start with "taxonomy_term--" and end with the vocabulary name (see example below)
 * source_url - The URL where the vocabulary is exported
 * source_user - If the source site is protected by HTTP Basic authentication (e.g. shield), this is the username (can be empty)
 * source_pass - If the source site is protected by HTTP Basic authentication, this is the password (can be empty)
