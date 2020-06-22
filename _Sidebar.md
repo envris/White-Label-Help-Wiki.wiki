@@ -38,7 +38,7 @@
   * [Tag](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Tag)
   * [Theme](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Theme)
   * [Report Content Type](https://github.com/envris/White-Label-Help-Wiki/wiki/Vocabulary:-Report-Content-Type)
-* **Components (Paragraphs)**
+* **[Components (Paragraphs)](https://github.com/envris/White-Label-Help-Wiki/wiki/Components:-Overview)**
   * [Accordion](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion)
   * [Accordion Group](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion-Group)
   * [Basic Text](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Basic-Text)
