@@ -6,7 +6,7 @@ The Geo-json URL for the Leaflet Map component.
 
 ## Detailed description
 
-Link to external GeoJSON feed. The GeoJSON data will be used to display the Leaflet Map.
+Link to external GeoJSON data. The GeoJSON data will be used to display the Leaflet Map.
 
 ***
 
