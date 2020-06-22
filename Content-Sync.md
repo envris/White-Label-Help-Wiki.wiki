@@ -30,7 +30,7 @@ To import the taxonomy terms from another site, the import settings are set in t
 
 The first setting is the "Sync mappings". This contains a list of all the vocabularies that should be imported from another site. The format is a list of lines where each line contains the fields:
 
-id|site_name|target_bundle|source_url|source_user|source_pass
+`id|site_name|target_bundle|source_url|source_user|source_pass`
 
 The fields are:
 * id - A unique id for the vocabulary on this site
@@ -42,7 +42,7 @@ The fields are:
 
 An example line for the "Sync mappings" is:
 
-region|Site source|taxonomy_term--region|http://<hostname>/export/taxonomy/region?_format=json|username|password
+`region|Site source|taxonomy_term--region|http://<hostname>/export/taxonomy/region?_format=json|username|password`
 
 The second setting is the "Time to live". This is the number of seconds to wait between checking if the vocabulary has been updated on the source site. This should be set reasonably high to reduce the load on the website from importing content. For example 604800 would import updates once per week.
 
