@@ -29,7 +29,7 @@ The iframe can be added to the content using the Component Media or embed the Me
 
 The "Iframe" media type has the following fields:
 
-* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Title)
+* [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name)
 * [URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---URL)
 * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
 * [Accessible Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript)
