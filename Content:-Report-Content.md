@@ -1,6 +1,6 @@
 ## Brief description
 
-To be updated.
+**Report content** entities make up the body of content included in the multi-node digital reports. Each report content node should be included in a report hierarchy.
 
 ***
 
@@ -50,6 +50,7 @@ The Full Content - White Label Sidebar Right is configured as follow:
 
 * Main Content
   * Components
+  * Report content listing
 * Sidebar Right
   * Book Navigation
   * Sidebar Components
