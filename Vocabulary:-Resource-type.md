@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Resource type" to indicate the type of resource on the White Label Site.
+Taxonomy vocabulary "Resource type" for categories of resource (e.g. “Fact sheet”, “Publication”, "Guide"). Resource type is used as exposed metadata on some view modes. 
 
 ***
 
