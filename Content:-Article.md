@@ -1,6 +1,6 @@
 ## Brief description
 
-To be updated.
+Used for short article content, such as news items, media releases, press statements, etc. Articles are assigned an article type.
 
 ***
 
