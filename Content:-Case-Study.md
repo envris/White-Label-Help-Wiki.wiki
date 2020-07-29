@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Case Study**. A case study of a topic, typically embedded into another page via "components".
+Content type **Case Study**. Used for self contained studies or investigations used to exemplify particular issues or situations. 
 
 ***
 
@@ -84,3 +84,6 @@ Package: Case Study
 
 ### Fields
 As listed above
+
+## Note for future development
+The EPBC Act Review Website has a "Case studies" component that allows case studies to be seamlessly embedded into other content. This functionality could be added to the White Label Asset.
