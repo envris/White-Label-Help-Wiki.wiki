@@ -1,6 +1,6 @@
 ## Brief description
 
-To be updated.
+Structures web content about events. Events are activities that people can attend (either physically or virtually). 
 
 ***
 
