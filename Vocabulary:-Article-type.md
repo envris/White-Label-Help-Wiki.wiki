@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Article Type" to indicate the type of article. E.g. media release, article, news, etc.
+Taxonomy vocabulary "Article Type" to indicate the type of article. E.g. media release, article, news, etc. The article type appears as exposed metadata on some content types.
 
 ***
 
