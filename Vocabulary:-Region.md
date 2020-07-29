@@ -1,6 +1,10 @@
 ## Brief description
 
-Taxonomy vocabulary "Region" which will be used to store locations metadata for the White Label Site.
+Taxonomy vocabulary "Region" which will be used to store region metadata and geospatial information for the White Label Site. Regions can be hierarchal, eg:
+* States and territories
+  * ACT
+  * NSW
+  * etc
 
 ***
 
