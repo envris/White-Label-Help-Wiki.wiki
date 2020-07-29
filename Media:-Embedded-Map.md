@@ -8,8 +8,6 @@ The "Embedded Map" media type is for embedding maps to the site from map service
 
 The "Embedded Map" media type consists of maps that are available to be embedded onto the content page throughout the White Label site.
 
-Further customisation of the "Embedded Map" media type can be done via "/admin/structure/media/manage/embedded_map".
-
 To add new "Embedded Map" media:
 * Go to Content → Media → Add Media → Embedded map
 
@@ -35,3 +33,5 @@ The "Embedded Map" media type has the following fields:
 * [Aspect ratio](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Aspect-ratio)
 * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)
 * [Accessible description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript) 
+
+Further customisation of the "Embedded Map" media type can be done via "/admin/structure/media/manage/embedded_map".
