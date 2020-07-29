@@ -17,7 +17,7 @@ The embedded map has these fields:
 * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name): Enter the media name.
 * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Image): Upload an image (recommended: a screenshot of the map). This image will be used as a thumbnail when browsing the media. It will not be displayed in the front end.
 * [URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---URL): The URL of the map to be embedded. The map service should provide a "share" URL which should be used here.
-*[Aspect ratio](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Aspect-ratio): Set the aspect ratio of the map (width:height - recommended ratio is 4:3)
+* [Aspect ratio](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Aspect-ratio): Set the aspect ratio of the map (width:height - recommended ratio is 4:3)
 * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Caption)(optional)
 * [Accessible description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Accessible-Description-or-Transcript) (optional)
 
