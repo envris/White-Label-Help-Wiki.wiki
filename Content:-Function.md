@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Function** for department regulatory functions.
+Structures web content about Departmental **functions** (e.g. regulatory functions such as import permits).
 
 ***
 
