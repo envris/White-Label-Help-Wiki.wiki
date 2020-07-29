@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Submission** which will be submitted by persons who are not the main web content authors. It is part of the Consultation package. 
+**Submissions** are formal submissions received by the Department as part of formal consultation activities. Individual submissions are published as web content, and can have associated attachment downloads. Submissions are associated with a single consultation. Submissions are high-volume, one-off content. They do not have image thumbnails, and the submission author is a free text field rather than an entity reference. 
 
 ***
 
@@ -9,7 +9,6 @@ Content type **Submission** which will be submitted by persons who are not the m
 Content editors and site admins can add the submission from "Content > Add content > Submission" (/node/add/submission).
 
 The "Submission" content type has the following fields:
-The "Article" content type has the following fields:
 
 * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Title) : Title of the page.
 * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Description) : Short description about the page.
@@ -18,7 +17,7 @@ The "Article" content type has the following fields:
 * [Published date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Published-date) : Published date of the page.
 * [Updated date](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Updated-date) : Last updated date of the page.
 * [Attachments](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Attachments): Document attachments for the submission.
-* [Submitted by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Submitted-by) : Submitter name (required).
+* [Submitted by](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Submitted-by) : Submitter name (required). This is a free text field, as the submitter should not be required to be captured as an entity within the site.
 * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation): Consultation related to the submission.
 * [Themes](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Themes): Themes related to the submission.
 * [Tags](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Tags): Tags related to the submission.
