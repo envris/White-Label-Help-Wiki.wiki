@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Audience" to store the list of content target audience for the White Label Site.
+Taxonomy vocabulary for categories of audience (e.g. “Mining”, “Tourism”). In future, the audience taxonomy could be used for basic audience targeting.
 
 ***
 
