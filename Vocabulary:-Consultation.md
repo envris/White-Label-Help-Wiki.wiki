@@ -2,7 +2,7 @@
 
 Taxonomy vocabulary "Consultation" to structure information about formal Departmental consultation activities. Consultations can have substantive web content and can use all of the available componentry. 
 
-Consultations have a strong relationship with [submissions](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission), which is the content type used to publish submissions received as part of consultation.
+Consultations are typically used in conjunction with [submissions](https://github.com/envris/White-Label-Help-Wiki/wiki/Content:-Submission), the content type used to publish submissions received as part of consultation.
 
 ***
 
