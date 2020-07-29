@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Program" to store list of programs for a site that support multiple programs.
+Taxonomy vocabulary "Program" for the list of Departmental programs of work. These programs can be nested into a hierarchical structure. Programs can have substantive web content and can use all of the available componentry.
 
 ***
 
