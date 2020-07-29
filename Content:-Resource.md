@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Resource** or publication is information or attachments relating to other content on the site. It can be embedded in components.
+Content type **Resource** is used for capturing specific resources such as fact sheets, guidelines, FAQs, etc. Resources can have attached document downloads, or external links. 
 
 ***
 
