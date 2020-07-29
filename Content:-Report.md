@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Report** for report pages.
+**Reports** are used to publish longform documents in a digital first format. Each published report will be made up of one report content entity and many report content entities. The Report content type is used to capture the metadata for the report, and is the root node for the report hierarchy. 
 
 ***
 
