@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Report Content Type" to indicate the type of report on the White Label Site.
+Taxonomy vocabulary "Report Content Type" is used for categories of report content (e.g. “Key finding”, “Recommendation”). Specific styles can be associated with types of report content (see the EPBC Act Review website for example). Report content type taxonomy pages are not intended for use as landing pages.
 
 ***
 
