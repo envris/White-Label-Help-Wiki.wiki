@@ -1,6 +1,6 @@
 ## Brief description
 
-Content type **Project** for activities and projects that form part of Programs of work.
+Structures web content about projects. Projects are typically activities undertaken for a specific purpose, that have a defined scope, time period, etc. Projects are often undertaken as part of programs of work.
 
 ***
 
