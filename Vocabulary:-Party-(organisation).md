@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Party (organisation)" to store the list of organisations and individuals. This taxonomy can be used to set the owner of a content.
+Taxonomy vocabulary "Party (organisation)" to structure information about relevant organisations or persons that have meaningful relationships with content. This is generally done by defining an entity relationship through the "Relevant Parties" or "Author" fields on the content.
 
 ***
 
