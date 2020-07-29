@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Theme" to tag a certain content with a theme.
+Taxonomy vocabulary "Theme" is used for high level categories of thematic subject area relevant to the content (e.g. “Conservation”, “Biosecurity”). Themes can be nested into a hierarchical structure. Themes can have substantive web content and can use all of the available componentry.
 
 ***
 
