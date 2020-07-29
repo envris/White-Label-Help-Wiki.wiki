@@ -1,6 +1,6 @@
 ## Brief description
 
-Taxonomy vocabulary "Tag" to tag a certain content type with a relevant tag.
+Taxonomy vocabulary "Tag" to tag a certain content type with a relevant subject based tag. This is used for the most granular level of tagging (eg "Koala", "Bees"). 
 
 ***
 
