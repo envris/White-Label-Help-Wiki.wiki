@@ -11,7 +11,7 @@ The iframe media can only be created by site administrators, but once created ca
 The "Iframe" media type consists of 3rd party contents that are available to be embedded onto the content page throughout the White Label site.
 
 To add new "iframe" media:
-* Go to Content → Media → Add Media → Embedded map
+* Go to Content → Media → Add Media → iframe
 
 The iframe media has these fields:
 * [Name](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Media---Name): Enter the media name.
