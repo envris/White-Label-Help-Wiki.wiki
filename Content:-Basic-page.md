@@ -1,6 +1,8 @@
 ## Brief description
 
-Content type **Basic page** for generic pages, landing pages, home page, textual pages.
+The **basic page** content type is for generic website pages (such as "Accessibility", "Contact Us", etc), landing pages, and the site's homepage. Basic pages do not allow explicit relationships with other entities on the site to be defined, and should not be used for substantive content. 
+
+Permission to create basic pages is limit to site editors and administrators, but content editors can edit existing basic pages.
 
 ***
 
