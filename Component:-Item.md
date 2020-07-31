@@ -1,6 +1,6 @@
 ## Brief description
 
-The Item component.
+An item list is made up of item components. 
 
 ***
 
@@ -37,6 +37,8 @@ The "Item" component has the following view modes configured:
 * [Teaser Illustrative](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser-Illustrative)
 * [Teaser](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Teaser)
 * [Icon](https://github.com/envris/White-Label-Help-Wiki/wiki/View-Modes:-Node---Icon)
+* Secondary Banner
+* Expandable card
 
 ***
 
