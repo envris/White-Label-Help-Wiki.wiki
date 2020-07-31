@@ -7,7 +7,7 @@ A component that displays contents in accordion style.
 ## Detailed description
 
 The accordion component contains:
-* title - used in the back-end only
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
 * heading - this will display in the header of the accordion
 * content - WYSIWYG editor
 * Speed - controls the speed of the open/close animation
