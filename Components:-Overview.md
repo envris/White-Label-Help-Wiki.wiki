@@ -1,18 +1,12 @@
 ## Brief description
 
-Components are sections of content that exist within a page.
+Components are sections of content that exist within a page. Components will display in the main body area of the content. You can add and delete components as needed, and drag and drop to rearrange existing components.
 
 ***
 
 ## Detailed description
 
 Various component types exist and serve a different purpose, so that you can tailor the information you wish display.
-
-***
-
-## Technical description
-
-Components are build using the paragraphs module.
 
 ### Available Components
 
@@ -28,8 +22,15 @@ Components are build using the paragraphs module.
   * [Item List](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item-List)
   * [Leaflet Map](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Leaflet-Map)
   * [Media](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Media)
-  * [Node Reference](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Node-Reference)
+  * [Node list](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Node-Reference)
   * [Quicklink Dropdown](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Quicklink-Dropdown)
   * [Timeline](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline)
   * [Timeline Event](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event)
   * [Webform](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Webform)
+
+***
+
+## Technical description
+
+Components are build using the paragraphs module.
+
