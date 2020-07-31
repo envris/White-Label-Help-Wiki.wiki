@@ -66,7 +66,7 @@
     * [Audiences](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Audiences)
     * [Citation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Citation)
     * [Components](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Components)
-    * [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation)
+    * [Consultation](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultation)
     * [Consultations](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Consultations)
     * [Copyright](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---Copyright)
     * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Node---CTA)
