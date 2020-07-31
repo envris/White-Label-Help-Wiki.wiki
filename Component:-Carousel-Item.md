@@ -1,6 +1,6 @@
 ## Brief description
 
-The Carousel Item component.
+Used to define the image items that will be displayed in the image [carousel](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Carousel).
 
 ***
 
