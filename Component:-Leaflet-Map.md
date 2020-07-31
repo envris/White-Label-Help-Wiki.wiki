@@ -1,15 +1,14 @@
 ## Brief description
 
-When creating or editing a content page, content editor can add one or more component in the "Components" field.
-
-One of them is the Leaflet Map component to display interactive map using [Leaflet JS Library](https://leafletjs.com/).
+The Leaflet Map component is used to display interactive map using [Leaflet JS Library](https://leafletjs.com/). These maps are intended for illustrative purposes, showing a region or set of locations. For geospatial data visualisations, please use the [embedded map](https://github.com/envris/White-Label-Help-Wiki/wiki/Media:-Embedded-Map) media entity. 
 
 ***
 
 ## Detailed description
 
 To add "Leaflet Map" component to a page, choose "Add Leaflet Map" from the "Components" field and then fill the details:
-* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title) : This title will be used in the CMS only
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
 * [Caption](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Caption): The caption text that will appear under the map.
 * [Geo-json URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-json-URL): GeoJSON data URL.
 * [GeoFeed URL](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Geo-Feed-URL): GeoJSON feed URL
