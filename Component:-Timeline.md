@@ -11,7 +11,7 @@ The Timeline component groups Timeline Event components together and display the
 Timelines have:
 * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
 * [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
-* Label: disregard this field, it should have been removed
+* _Label: disregard this field, it should have been removed_
 * Timeline events: Enter 1-8 events to display on the timeline (recommended minimum of three events)
 
 ***
@@ -21,3 +21,5 @@ Timelines have:
 ### Fields
 
 As above
+
+Note for future development: The label field is superfluous and should have been removed.
