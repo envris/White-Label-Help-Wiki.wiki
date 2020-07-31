@@ -21,6 +21,4 @@ The quicklinks component has these fields:
 
 ### Fields
 
-* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title)
-* [Label](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Label)
-* [Links](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Links)
+As above
