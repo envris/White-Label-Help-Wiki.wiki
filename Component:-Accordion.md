@@ -1,6 +1,6 @@
 ## Brief description
 
-A component that displays contents in accordion style.
+A component that displays contents in accordion style. Accordions must be added and managed in [accordion groups](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Accordion-Group).
 
 ***
 
