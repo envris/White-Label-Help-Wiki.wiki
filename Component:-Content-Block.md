@@ -10,7 +10,7 @@ To add "Content Block" component to a page, choose "Add Content Block" from the 
 
 The block component has:
 * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
-* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the block content - optional.
 * Block: Dropdown list of all the available content blocks.
 
 ***
