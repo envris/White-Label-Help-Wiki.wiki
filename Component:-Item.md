@@ -1,6 +1,8 @@
 ## Brief description
 
-An item list is made up of item components. 
+An [item list](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item-List) is made up of item components. Item lists allow content editors to manually create styled link user interfaces (cards, flags, etc) to other web content.
+
+To use, populate the item with the fields required for the desired view mode.
 
 ***
 
