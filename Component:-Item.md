@@ -11,17 +11,17 @@ An item list is made up of item components.
 The "Item" component has the following fields:
 
 * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title)
-: Title of the page.
+: For backend management only, not output to end user.
 * [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading)
-: The heading of the component.
+: The heading of the item, used in all view modes.
 * [Description](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Summary)
-: The image of the item.
+: A short 1-3 sentence description that will display in the detail region on viewmodes.
 * [Image](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Image)
-: A short summary about the Item component.
+: Item image used in illustrative view modes. 
 * [CTA](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Url)
-: A link to the item.
+: A destination link and associated link text.
 * [Info](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Item-Info)
-: The “Read More” link text when displayed in a list.
+: Not currently in use, but could be used in future to output information into the "meta" region of view modes.
 
 ### View modes
 
