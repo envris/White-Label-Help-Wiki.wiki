@@ -6,8 +6,12 @@ A component that displays contents in accordion style.
 
 ## Detailed description
 
-The accordion component contains a header and content. By defaults, the content is hidden. Clicking on the header will show the content.
-
+The accordion component contains:
+* title - used in the back-end only
+* heading - this will display in the header of the accordion
+* content - WYSIWYG editor
+* Speed - controls the speed of the open/close animation
+* Orientation - controls whether the accordion is open or closed by default
 ***
 
 ## Technical description
