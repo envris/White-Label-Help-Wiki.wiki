@@ -7,8 +7,8 @@ When creating or editing a content page, content editor can add one or more comp
 ## Detailed description
 
 To add "Content" component to a page, choose "Add Content" from the "Components" field and then fill the details:
-* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title) : This title will be used in the CMS only
-* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): The heading text that will appear on the component
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
 * [Body](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Body): Main content of the component
 * [Read More](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More): CTA button that can link to internal or external page.
 * Background colour: Background colours can be used to emphasis or differentiate content. The available background colours are:
