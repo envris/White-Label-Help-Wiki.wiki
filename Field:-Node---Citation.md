@@ -1,6 +1,6 @@
 ## Brief description
 
-Recommended citation for a Resource or Report.
+Allows a content editor to include a recommended citation for a Resource or Report.
 
 ***
 
