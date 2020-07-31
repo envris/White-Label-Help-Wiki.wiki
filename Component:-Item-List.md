@@ -16,7 +16,8 @@ The item list component has these fields:
 * [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
 * [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
 * [Items](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Item): Add one or more item components to the list
-* [Optional Read more](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More): Optional information that will display as a styled "read more" (with custom link text) in the bottom right hand area under the item list. 
+* [Optional Read more](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Read-More): Optional information that will display as a styled "read more" (with custom link text) in the bottom right hand area under the item list.
+* View mode and layout: Dropdown list of possible view modes 
 
 
 ***
