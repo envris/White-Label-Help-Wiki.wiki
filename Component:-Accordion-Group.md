@@ -6,13 +6,14 @@ The grouping of Accordion components.
 
 ## Detailed description
 
-The Accordion Group component groups Accordion components together.
+The Accordion Group component groups Accordion components together. It has:
 
-It has a heading and the following buttons to change the orientation of the Accordion components:
-
-* Open All
-* Close All
-* Toggle All
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
+* Buttons to change the orientation of the Accordion components:
+  * Open All
+  * Close All
+  * Toggle All
 
 ***
 
