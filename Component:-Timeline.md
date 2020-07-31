@@ -1,12 +1,18 @@
 ## Brief description
 
-A collection of Timeline Event components.
+Timelines are used to showcase progress towards a linear progression of milestones. A timeline is a collection of [timeline events](https://github.com/envris/White-Label-Help-Wiki/wiki/Component:-Timeline-Event) components.
 
 ***
 
 ## Detailed description
 
-The Timeline component groups Timeline Event components together and display them in a timeline.
+The Timeline component groups Timeline Event components together and display them in a timeline. The order that the timeline events will be displayed in is controlled by their order in the timeline (_not_ the chronological order of their date field).
+
+Timelines have:
+* [Title](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Title): Used in the back-end only and to generate anchor links
+* [Heading](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Heading): Displays a H2 above the component content - optional.
+* Label: disregard this field, it should have been removed
+* Timeline events: Enter 1-8 events to display on the timeline (recommended minimum of three events)
 
 ***
 
@@ -14,5 +20,4 @@ The Timeline component groups Timeline Event components together and display the
 
 ### Fields
 
-* [Label](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Label)
-* [Events](https://github.com/envris/White-Label-Help-Wiki/wiki/Field:-Component---Events)
+As above
